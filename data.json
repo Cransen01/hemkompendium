@@ -1,215 +1,2166 @@
 {
   "version": 4,
   "items": [
-    {"id":"#01","room":"Kök","name":"Moulinex Vattenkokare","model":"Modellkod saknas","notes":"Bimetalltermostat + torrkörningsskydd."},
-    {"id":"#02","room":"Kök","name":"Philips Blender","model":"HR2094 / HR2090 (750 W)","notes":"Glaskanna 1,5 L. Löstagbar knivenhet/packning."},
-    {"id":"#03","room":"Kök","name":"Moccamaster","model":"KBG Select","notes":"1,25 L, kopparelement 1520 W. Fyll aldrig med kaffekannan."},
-    {"id":"#04","room":"Kök","name":"Tower Slow Cooker","model":"Cavaletto-serien","notes":"Low/High/Warm (max 4 h). Keramikgryta tål ej termisk chock."},
-    {"id":"#05","room":"Kök","name":"Clas Ohlson Air Fryer","model":"44-4412 (DF7005F-GS, 1300 W)","notes":"Täck aldrig ovansidan."},
-    {"id":"#06","room":"Kök","name":"Electrolux Inbyggnadsmikro","model":"PNC saknas","notes":"Håll glimmerplattan på höger innervägg ren och torr."},
-    {"id":"#07","room":"Kök","name":"Electrolux Selection Ugn","model":"PNC saknas","notes":"50–275 °C. Ställ klockan efter strömavbrott."},
-    {"id":"#08","room":"Kök","name":"Tovenco Köksfläkt","model":"TVC-FL01 (Ser.nr 101297)","notes":"200 W motor. Halogen GU4/MR11 max 20 W (byt 1,8 W LED mot 16 W/20 W)."},
-    {"id":"#09","room":"Kök","name":"Electrolux Glaskeramikhäll","model":"PNC saknas","notes":"Strålningsvärme, dubbel + oval zon."},
-    {"id":"#10","room":"Kök","name":"Samsung Side-by-Side Kyl/Frys","model":"RS67N8211S9 (Rev. 02)","notes":"609 L, R-600a. Isbehållare: LIFT TO REMOVE. Filter DA29-10105J."},
-    {"id":"#11","room":"Kök","name":"nordica Elvisp","model":"5-SPEED","notes":"Endast vispar diskas."},
-    {"id":"#12","room":"Kök","name":"Moulinex Stavmixer","model":"Turbomix Plus (350 W)","notes":"Kör aldrig tom utanför bunke."},
-    {"id":"#13","room":"Kök","name":"OBH Nordica Smörgåsgrill","model":"Quick Toast-serien","notes":"Non-stick, inga metallredskap."},
-    {"id":"#14","room":"Kök","name":"Yonanas Dessertmaskin","model":"Classic Model 901 (200 W)","notes":"Låt frukt tina 5–10 min före pressning."},
-    {"id":"#15","room":"Kök","name":"Rostfri Brödrost","model":"Märke saknas","notes":"2-skivors."},
-    {"id":"#16","room":"Kök","name":"Digital Köksvåg","model":"Marmormönster","notes":"Troligen CR2032-batteri."},
-    {"id":"#17","room":"Kök/El","name":"Loevschall Köksspottar","model":"SET70-D + 4× UNI-MD Flex IP44","notes":"4× G4 12 V 10 W halogen (max 10 W/spot, 40 W totalt). Trafo 20–70 W."},
-    {"id":"#18","room":"Ljud","name":"Marshall Stanmore II","model":"Bluetooth","notes":"AUX/RCA/BT 5.0. Håll avstånd till vägg."},
-    {"id":"#19","room":"Ljud","name":"Crosley Cruiser Skivspelare","model":"CR8005D / CR8005F","notes":"NP6-nål. Kan kopplas via RCA till Stanmore II."},
-    {"id":"#20","room":"Ljud","name":"Logitech Z-5500 Digital","model":"5.1 THX Control Pod","notes":"Vardagsrum. Använd ej vanlig VGA-kabel."},
-    {"id":"#21","room":"Spel","name":"Sony PS3 Slim","model":"CECH-2000/2500/3000","notes":"5 sek strömknapp = bildreset."},
-    {"id":"#22","room":"Ljud/Spel","name":"Sony Pulse Elite Headset","model":"CECHYA-0086","notes":"2,4 GHz USB-dongel, BassImpact."},
-    {"id":"#23","room":"El","name":"Diazed Proppskåp","model":"B4 (12 proppar)","notes":"6A=grön, 10A=röd, 16A=grå."},
-    {"id":"#24","room":"Spel","name":"Sony PS5 Original","model":"CFI-1000/1100/1200","notes":"VIKTIGT: Skåplucka alltid öppen vid spel!"},
-    {"id":"#25","room":"Spel","name":"Nintendo Switch","model":"Standard (HAC-001)","notes":"Använd original-USB-C i dockan."},
-    {"id":"#26","room":"Bild","name":"Samsung 75\" QLED 4K TV","model":"Modell i Support-meny","notes":"Ingen spray direkt på skärm."},
-    {"id":"#27","room":"Badrum","name":"Gustavsberg Nautic Toalett","model":"1500/5500-serien","notes":"Duo-spolning. Undvik klorin i cistern."},
-    {"id":"#28","room":"Badrum","name":"Tvättställ + Blandare","model":"Lyftbar bottenventil","notes":"Milt medel på svart skål."},
-    {"id":"#29","room":"Badrum","name":"Takdusch + Termostatblandare","model":"Märke saknas","notes":"Skållningsskydd + backventiler."},
-    {"id":"#30","room":"Tvätt","name":"Hisense Tvätt/Tork","model":"Pure Steam / PureJet 10/6 kg","notes":"Max 6 kg vid torkning!"},
-    {"id":"#31","room":"Verkstad","name":"Bambu Lab P1S + AMS","model":"CoreXY 3D-skrivare","notes":"PLA/PETG: dörr på glänt. SMÖRJ ALDRIG kolstavar!"},
-    {"id":"#32","room":"Dator","name":"Custom Gaming-PC","model":"R9 3900X / RX 6800 XT / X570 / 64 GB","notes":"Lian Li O11D, AIO, SteamOS."},
-    {"id":"#33","room":"Dator","name":"4× Skärmar","model":"AG322QWG4, G27FC, G70NC, GN246HL","notes":"GN246HL: max 60 Hz över HDMI."},
-    {"id":"#34","room":"Dator","name":"Skrivbordsljud & Tillbehör","model":"QuadCast, PSA1+, Z906, ROG Spatha, KBD","notes":"QuadCast: njure/cardioid för tal."},
-    {"id":"#35","room":"Kontor","name":"Canon PIXMA TS5055","model":"Bläckstråleskrivare","notes":"5 patroner (PGBK + BK + C/M/Y)."},
-    {"id":"#36","room":"Djur","name":"4× Terrarier + Fogger","model":"Exo Terra m.fl.","notes":"Destillerat vatten i fogger. Håll tyg borta från värmedome!"},
-    {"id":"#37","room":"Städ","name":"Samsung Jet 90","model":"VS20R90 + Z Station","notes":"Filter torkar alltid minst 24 h."},
-    {"id":"#38","room":"Städ","name":"SilverCrest Rengöringsborste","model":"SRAT 4 (4 V, IPX5)","notes":"Stäng gummilock, ladda 5 V max."},
-    {"id":"#39","room":"Klädvård","name":"Ångstrykjärn","model":"Vitt/blått","notes":"Töm alltid tanken efter bruk."},
-    {"id":"#40","room":"Mobil","name":"Nothing Phone (2)","model":"Böjd >5° efter krock","notes":"SÄKERHET: Ha koll på värme/svullnad. Undvik trådlös laddning!"},
-    {"id":"#41","room":"Mobil","name":"Xiaomi Redmi 15 5G","model":"Backup-mobil","notes":"Förvara runt 50–60 % laddning."},
-    {"id":"#42","room":"Transport","name":"Biltema Elcykel 28\"","model":"8 växlar (2000043704)","notes":"Under felsökning."},
-    {"id":"#43","room":"Kök","name":"Electrolux Diskmaskin","model":"ESL 4120 (45 cm, 9 kuvert)","notes":"Cancel: håll 70° + 65° samtidigt."},
-    {"id":"#44","room":"Kök/VVS","name":"VVS under diskhon","model":"Bitron Type 88 + Vatette + vattenlås","notes":"Diskmaskinens eluttag sitter nere t.v."},
-    {"id":"#45","room":"Kök","name":"Franke Diskho","model":"DIX 260 F (62,5×50 cm)","notes":"Rostfritt: inget kvarlämnat klorin."},
-    {"id":"#46","room":"Smarthem","name":"Philips Hue Dimmer Switch V2","model":"RWL022","notes":"1× CR2032. Reset: håll hue-knappen 10 sek."},
-    {"id":"#47","room":"Smarthem","name":"IKEA STYRBAR Fjärrkontroll","model":"E2001 (rostfritt)","notes":"2× AAA, IP44. Parning under batterilock."},
-    {"id":"#48","room":"Belysning","name":"Vägglampor Up/Down (2 st)","model":"Vardagsrum ribbvägg","notes":"Kolla etikett under fäste vid byte."},
-    {"id":"#49","room":"Belysning","name":"Taklampa Vardagsrum","model":"5 tygskärmar","notes":"Klusterlampa."},
-    {"id":"#50","room":"Klimat","name":"Electrolux ChillFlex Pro AC","model":"EXP26U338HW (PNC 950 010 966)","notes":"R290 (brandfarlig propan). Använd/förvara i rum > 12 m²!"},
-    {"id":"#51","room":"Sovrum","name":"Belkin TrueFreedom Pro","model":"WIZ006 (Qi 2×10 W)","notes":"Orange LED = fel/för tjockt skal (>3 mm)."},
-    {"id":"#52","room":"Sovrum","name":"Sonic Bomb Väckarklocka","model":"SBB500ss","notes":"Testläge: Snooze+Time 3 sek (7ES7)."},
-    {"id":"#53","room":"Sovrum","name":"4-USE 72 W Laddare","model":"Art.nr 237793","notes":"USB-C PD 60 W + 3× USB-A 12 W delat."},
-    {"id":"#54","room":"Smarthem","name":"IKEA TRÅDFRI GU10 (3×3-spot)","model":"LED1923R5 (WS/CWS) + LED1837R5 (WW)","notes":"Ej fast väggdimmer! Kolla ev. brytare/puck med elektriker."},
-    {"id":"H01","room":"Lägenhet","name":"Lägenheten (Generellt)","model":"Ventilation, säkerhet, golvbrunn","notes":"Brandvarnare, lister, element & beslag."},
-    {"id":"P01","room":"Plagg","tag":"Vardagsplagg","name":"Vardagsplagg & Ytterkläder","model":"Stickat, jackor, skjortor","notes":"Vädra oftare, tvätta svalare (30 °C) ut-och-in."},
-    {"id":"P02","room":"Plagg","tag":"Skor & Läder","name":"Skor & Läder","model":"Kängor, sneakers, bälten","notes":"Vila 24 h mellan bruk, skoblock & impregnering."},
-    {"id":"L01","room":"Plagg","tag":"Latex","name":"Latexplagg","model":"Framtida skötsel & förvaring","notes":"Ren silikon/talk. Undvik olja, metall & UV."}
+    {
+      "id": "#01",
+      "room": "Kök",
+      "name": "Moulinex Vattenkokare",
+      "model": "Modellkod saknas",
+      "notes": "Bimetalltermostat + torrkörningsskydd."
+    },
+    {
+      "id": "#02",
+      "room": "Kök",
+      "name": "Philips Blender",
+      "model": "HR2094 / HR2090 (750 W)",
+      "notes": "Glaskanna 1,5 L. Löstagbar knivenhet/packning."
+    },
+    {
+      "id": "#03",
+      "room": "Kök",
+      "name": "Moccamaster",
+      "model": "KBG Select",
+      "notes": "1,25 L, kopparelement 1520 W. Fyll aldrig med kaffekannan."
+    },
+    {
+      "id": "#04",
+      "room": "Kök",
+      "name": "Tower Slow Cooker",
+      "model": "Cavaletto-serien",
+      "notes": "Low/High/Warm (max 4 h). Keramikgryta tål ej termisk chock."
+    },
+    {
+      "id": "#05",
+      "room": "Kök",
+      "name": "Clas Ohlson Air Fryer",
+      "model": "44-4412 (DF7005F-GS, 1300 W)",
+      "notes": "Täck aldrig ovansidan."
+    },
+    {
+      "id": "#06",
+      "room": "Kök",
+      "name": "Electrolux Inbyggnadsmikro",
+      "model": "PNC saknas",
+      "notes": "Håll glimmerplattan på höger innervägg ren och torr."
+    },
+    {
+      "id": "#07",
+      "room": "Kök",
+      "name": "Electrolux Selection Ugn",
+      "model": "PNC saknas",
+      "notes": "50–275 °C. Ställ klockan efter strömavbrott."
+    },
+    {
+      "id": "#08",
+      "room": "Kök",
+      "name": "Tovenco Köksfläkt",
+      "model": "TVC-FL01 (Ser.nr 101297)",
+      "notes": "200 W motor. Halogen GU4/MR11 max 20 W (byt 1,8 W LED mot 16 W/20 W)."
+    },
+    {
+      "id": "#09",
+      "room": "Kök",
+      "name": "Electrolux Glaskeramikhäll",
+      "model": "PNC saknas",
+      "notes": "Strålningsvärme, dubbel + oval zon."
+    },
+    {
+      "id": "#10",
+      "room": "Kök",
+      "name": "Samsung Side-by-Side Kyl/Frys",
+      "model": "RS67N8211S9 (Rev. 02)",
+      "notes": "609 L, R-600a. Isbehållare: LIFT TO REMOVE. Filter DA29-10105J."
+    },
+    {
+      "id": "#11",
+      "room": "Kök",
+      "name": "nordica Elvisp",
+      "model": "5-SPEED",
+      "notes": "Endast vispar diskas."
+    },
+    {
+      "id": "#12",
+      "room": "Kök",
+      "name": "Moulinex Stavmixer",
+      "model": "Turbomix Plus (350 W)",
+      "notes": "Kör aldrig tom utanför bunke."
+    },
+    {
+      "id": "#13",
+      "room": "Kök",
+      "name": "OBH Nordica Smörgåsgrill",
+      "model": "Quick Toast-serien",
+      "notes": "Non-stick, inga metallredskap."
+    },
+    {
+      "id": "#14",
+      "room": "Kök",
+      "name": "Yonanas Dessertmaskin",
+      "model": "Classic Model 901 (200 W)",
+      "notes": "Låt frukt tina 5–10 min före pressning."
+    },
+    {
+      "id": "#15",
+      "room": "Kök",
+      "name": "Rostfri Brödrost",
+      "model": "Märke saknas",
+      "notes": "2-skivors."
+    },
+    {
+      "id": "#16",
+      "room": "Kök",
+      "name": "Digital Köksvåg",
+      "model": "Marmormönster",
+      "notes": "Troligen CR2032-batteri."
+    },
+    {
+      "id": "#17",
+      "room": "Kök/El",
+      "name": "Loevschall Köksspottar",
+      "model": "SET70-D + 4× UNI-MD Flex IP44",
+      "notes": "4× G4 12 V 10 W halogen (max 10 W/spot, 40 W totalt). Trafo 20–70 W."
+    },
+    {
+      "id": "#18",
+      "room": "Ljud",
+      "name": "Marshall Stanmore II",
+      "model": "Bluetooth",
+      "notes": "AUX/RCA/BT 5.0. Håll avstånd till vägg."
+    },
+    {
+      "id": "#19",
+      "room": "Ljud",
+      "name": "Crosley Cruiser Skivspelare",
+      "model": "CR8005D / CR8005F",
+      "notes": "NP6-nål. Kan kopplas via RCA till Stanmore II."
+    },
+    {
+      "id": "#20",
+      "room": "Ljud",
+      "name": "Logitech Z-5500 Digital",
+      "model": "5.1 THX Control Pod",
+      "notes": "Vardagsrum. Använd ej vanlig VGA-kabel."
+    },
+    {
+      "id": "#21",
+      "room": "Spel",
+      "name": "Sony PS3 Slim",
+      "model": "CECH-2000/2500/3000",
+      "notes": "5 sek strömknapp = bildreset."
+    },
+    {
+      "id": "#22",
+      "room": "Ljud/Spel",
+      "name": "Sony Pulse Elite Headset",
+      "model": "CECHYA-0086",
+      "notes": "2,4 GHz USB-dongel, BassImpact."
+    },
+    {
+      "id": "#23",
+      "room": "El",
+      "name": "Diazed Proppskåp",
+      "model": "B4 (12 proppar)",
+      "notes": "6A=grön, 10A=röd, 16A=grå."
+    },
+    {
+      "id": "#24",
+      "room": "Spel",
+      "name": "Sony PS5 Original",
+      "model": "CFI-1000/1100/1200",
+      "notes": "VIKTIGT: Skåplucka alltid öppen vid spel!"
+    },
+    {
+      "id": "#25",
+      "room": "Spel",
+      "name": "Nintendo Switch",
+      "model": "Standard (HAC-001)",
+      "notes": "Använd original-USB-C i dockan."
+    },
+    {
+      "id": "#26",
+      "room": "Bild",
+      "name": "Samsung 75\" QLED 4K TV",
+      "model": "Modell i Support-meny",
+      "notes": "Ingen spray direkt på skärm."
+    },
+    {
+      "id": "#27",
+      "room": "Badrum",
+      "name": "Gustavsberg Nautic Toalett",
+      "model": "1500/5500-serien",
+      "notes": "Duo-spolning. Undvik klorin i cistern."
+    },
+    {
+      "id": "#28",
+      "room": "Badrum",
+      "name": "Tvättställ + Blandare",
+      "model": "Lyftbar bottenventil",
+      "notes": "Milt medel på svart skål."
+    },
+    {
+      "id": "#29",
+      "room": "Badrum",
+      "name": "Takdusch + Termostatblandare",
+      "model": "Märke saknas",
+      "notes": "Skållningsskydd + backventiler."
+    },
+    {
+      "id": "#30",
+      "room": "Tvätt",
+      "name": "Hisense Tvätt/Tork",
+      "model": "Pure Steam / PureJet 10/6 kg",
+      "notes": "Max 6 kg vid torkning!"
+    },
+    {
+      "id": "#31",
+      "room": "Verkstad",
+      "name": "Bambu Lab P1S + AMS",
+      "model": "CoreXY 3D-skrivare",
+      "notes": "PLA/PETG: dörr på glänt. SMÖRJ ALDRIG kolstavar!"
+    },
+    {
+      "id": "#32",
+      "room": "Dator",
+      "name": "Custom Gaming-PC",
+      "model": "R9 3900X / RX 6800 XT / X570 / 64 GB",
+      "notes": "Lian Li O11D, AIO, SteamOS."
+    },
+    {
+      "id": "#33",
+      "room": "Dator",
+      "name": "4× Skärmar",
+      "model": "AG322QWG4, G27FC, G70NC, GN246HL",
+      "notes": "GN246HL: max 60 Hz över HDMI."
+    },
+    {
+      "id": "#34",
+      "room": "Dator",
+      "name": "Skrivbordsljud & Tillbehör",
+      "model": "QuadCast, PSA1+, Z906, ROG Spatha, KBD",
+      "notes": "QuadCast: njure/cardioid för tal."
+    },
+    {
+      "id": "#35",
+      "room": "Kontor",
+      "name": "Canon PIXMA TS5055",
+      "model": "Bläckstråleskrivare",
+      "notes": "5 patroner (PGBK + BK + C/M/Y)."
+    },
+    {
+      "id": "#36",
+      "room": "Djur",
+      "name": "4× Terrarier + Fogger",
+      "model": "Exo Terra m.fl.",
+      "notes": "Destillerat vatten i fogger. Håll tyg borta från värmedome!"
+    },
+    {
+      "id": "#37",
+      "room": "Städ",
+      "name": "Samsung Jet 90",
+      "model": "VS20R90 + Z Station",
+      "notes": "Filter torkar alltid minst 24 h."
+    },
+    {
+      "id": "#38",
+      "room": "Städ",
+      "name": "SilverCrest Rengöringsborste",
+      "model": "SRAT 4 (4 V, IPX5)",
+      "notes": "Stäng gummilock, ladda 5 V max."
+    },
+    {
+      "id": "#39",
+      "room": "Klädvård",
+      "name": "Ångstrykjärn",
+      "model": "Vitt/blått",
+      "notes": "Töm alltid tanken efter bruk."
+    },
+    {
+      "id": "#40",
+      "room": "Mobil",
+      "name": "Nothing Phone (2)",
+      "model": "Böjd >5° efter krock",
+      "notes": "SÄKERHET: Ha koll på värme/svullnad. Undvik trådlös laddning!"
+    },
+    {
+      "id": "#41",
+      "room": "Mobil",
+      "name": "Xiaomi Redmi 15 5G",
+      "model": "Backup-mobil",
+      "notes": "Förvara runt 50–60 % laddning."
+    },
+    {
+      "id": "#42",
+      "room": "Transport",
+      "name": "Biltema Elcykel 28\"",
+      "model": "8 växlar (2000043704)",
+      "notes": "Under felsökning."
+    },
+    {
+      "id": "#43",
+      "room": "Kök",
+      "name": "Electrolux Diskmaskin",
+      "model": "ESL 4120 (45 cm, 9 kuvert)",
+      "notes": "Cancel: håll 70° + 65° samtidigt."
+    },
+    {
+      "id": "#44",
+      "room": "Kök/VVS",
+      "name": "VVS under diskhon",
+      "model": "Bitron Type 88 + Vatette + vattenlås",
+      "notes": "Diskmaskinens eluttag sitter nere t.v."
+    },
+    {
+      "id": "#45",
+      "room": "Kök",
+      "name": "Franke Diskho",
+      "model": "DIX 260 F (62,5×50 cm)",
+      "notes": "Rostfritt: inget kvarlämnat klorin."
+    },
+    {
+      "id": "#46",
+      "room": "Smarthem",
+      "name": "Philips Hue Dimmer Switch V2",
+      "model": "RWL022",
+      "notes": "1× CR2032. Reset: håll hue-knappen 10 sek."
+    },
+    {
+      "id": "#47",
+      "room": "Smarthem",
+      "name": "IKEA STYRBAR Fjärrkontroll",
+      "model": "E2001 (rostfritt)",
+      "notes": "2× AAA, IP44. Parning under batterilock."
+    },
+    {
+      "id": "#48",
+      "room": "Belysning",
+      "name": "Vägglampor Up/Down (2 st)",
+      "model": "Vardagsrum ribbvägg",
+      "notes": "Kolla etikett under fäste vid byte."
+    },
+    {
+      "id": "#49",
+      "room": "Belysning",
+      "name": "Taklampa Vardagsrum",
+      "model": "5 tygskärmar",
+      "notes": "Klusterlampa."
+    },
+    {
+      "id": "#50",
+      "room": "Klimat",
+      "name": "Electrolux ChillFlex Pro AC",
+      "model": "EXP26U338HW (PNC 950 010 966)",
+      "notes": "R290 (brandfarlig propan). Använd/förvara i rum > 12 m²!"
+    },
+    {
+      "id": "#51",
+      "room": "Sovrum",
+      "name": "Belkin TrueFreedom Pro",
+      "model": "WIZ006 (Qi 2×10 W)",
+      "notes": "Orange LED = fel/för tjockt skal (>3 mm)."
+    },
+    {
+      "id": "#52",
+      "room": "Sovrum",
+      "name": "Sonic Bomb Väckarklocka",
+      "model": "SBB500ss",
+      "notes": "Testläge: Snooze+Time 3 sek (7ES7)."
+    },
+    {
+      "id": "#53",
+      "room": "Sovrum",
+      "name": "4-USE 72 W Laddare",
+      "model": "Art.nr 237793",
+      "notes": "USB-C PD 60 W + 3× USB-A 12 W delat."
+    },
+    {
+      "id": "#54",
+      "room": "Smarthem",
+      "name": "IKEA TRÅDFRI GU10 (3×3-spot)",
+      "model": "LED1923R5 (WS/CWS) + LED1837R5 (WW)",
+      "notes": "Ej fast väggdimmer! Kolla ev. brytare/puck med elektriker."
+    },
+    {
+      "id": "H01",
+      "room": "Lägenhet",
+      "name": "Lägenheten (Generellt)",
+      "model": "Ventilation, säkerhet, golvbrunn",
+      "notes": "Brandvarnare, lister, element & beslag."
+    },
+    {
+      "id": "P01",
+      "room": "Plagg",
+      "tag": "Vardagsplagg",
+      "name": "Vardagsplagg & Ytterkläder",
+      "model": "Stickat, jackor, skjortor",
+      "notes": "Vädra oftare, tvätta svalare (30 °C) ut-och-in."
+    },
+    {
+      "id": "P02",
+      "room": "Plagg",
+      "tag": "Skor & Läder",
+      "name": "Skor & Läder",
+      "model": "Kängor, sneakers, bälten",
+      "notes": "Vila 24 h mellan bruk, skoblock & impregnering."
+    },
+    {
+      "id": "L01",
+      "room": "Plagg",
+      "tag": "Latex",
+      "name": "Latexplagg",
+      "model": "Framtida skötsel & förvaring",
+      "notes": "Ren silikon/talk. Undvik olja, metall & UV."
+    }
   ],
   "tasks": [
-    {"id":"t01","itemId":"#43","category":"Kök","title":"Rensa bottensilar i diskmaskin","intervalDays":7,"lastDone":null,"notes":"Kolla även hålen i spolarmarna."},
-    {"id":"t02","itemId":"#09","category":"Kök","title":"Rengör glaskeramikhäll","intervalDays":7,"lastDone":null,"notes":"Hällskrapa + Vitro Care på kall häll."},
-    {"id":"t03","itemId":"#45","category":"Kök","title":"Torka & skölj Franke-diskhon","intervalDays":7,"lastDone":null,"notes":"Rengör i borstningens riktning."},
-    {"id":"t04","itemId":"#06","category":"Kök","title":"Torka ur mikrovågsugn","intervalDays":7,"lastDone":null,"notes":"Kolla särskilt lucklist & glimmerplatta."},
-    {"id":"t05","itemId":"#37","category":"Städ/AC","title":"Töm Samsung Jet 90 dammbehållare","intervalDays":7,"lastDone":null,"notes":"Töm före MAX-linjen."},
-    {"id":"t06","itemId":"#36","category":"Djur","title":"Skölj foggertank & kolla terrarier","intervalDays":7,"lastDone":null,"notes":"Endast destillerat vatten. Kolla temp/hygrometer & tyg mot lampor."},
-    {"id":"t07","itemId":"#31","category":"Verkstad/Kontor","title":"Diska Bambu P1S byggplatta","intervalDays":7,"lastDone":null,"notes":"Varmt vatten + vanligt diskmedel."},
-    {"id":"t08","itemId":"#19","category":"Ljud/Spel","title":"Borsta Crosley-nål & torka skivor","intervalDays":7,"lastDone":null,"notes":"Borsta nålen bakifrån→framåt."},
-    {"id":"t09","itemId":"#40","category":"Mobil/Cykel","title":"Backup & batterikoll Nothing Phone (2)","intervalDays":7,"lastDone":null,"notes":"Säkerhetskoll: svullnad/värme."},
-    {"id":"t10","itemId":"#08","category":"Kök","title":"Diska Tovenco fettfilter","intervalDays":30,"lastDone":null,"notes":"1–2×/mån i diskmaskin eller hett diskvatten."},
-    {"id":"t11","itemId":"#01","category":"Kök","title":"Avkalka Moulinex vattenkokare","intervalDays":30,"lastDone":null,"notes":"0,5 L 8% ättika 1 h eller 25 g citronsyra 15 min."},
-    {"id":"t12","itemId":"#05","category":"Kök","title":"Torka fett från Air Fryer-element","intervalDays":30,"lastDone":null,"notes":"Sval & urdragen."},
-    {"id":"t13","itemId":"#15","category":"Kök","title":"Töm smulbricka på brödrost","intervalDays":30,"lastDone":null,"notes":"Urdragen."},
-    {"id":"t14","itemId":"#43","category":"Kök","title":"Kör diskmaskin 70° / maskinrengöring","intervalDays":30,"lastDone":null,"notes":"Löser upp fettavlagringar."},
-    {"id":"t15","itemId":"#10","category":"Kök","title":"Torka kyl-/fryslister & kolla luftflöde","intervalDays":30,"lastDone":null,"notes":"Se till att påsar ej täpper till under ismaskinen."},
-    {"id":"t16","itemId":"#30","category":"Badrum/Tvätt","title":"Kör Hisense Drum Clean (90°)","intervalDays":30,"lastDone":null,"notes":"Motverkar dålig lukt & mögel."},
-    {"id":"t17","itemId":"#28","category":"Badrum/Tvätt","title":"Lyft & rensa tvättställets bottenventil","intervalDays":30,"lastDone":null,"notes":"Ta bort hår & tvålrester."},
-    {"id":"t18","itemId":"#29","category":"Badrum/Tvätt","title":"Gnugga silikonmunstycken på takdusch","intervalDays":30,"lastDone":null,"notes":"Lossar kalkavlagringar."},
-    {"id":"t19","itemId":"#27","category":"Badrum/Tvätt","title":"Kolla att Nautic-toaletten inte rinner","intervalDays":30,"lastDone":null,"notes":"Lyssna & kika på porslinets bakkant."},
-    {"id":"t20","itemId":"#37","category":"Städ/AC","title":"Tvätta Jet 90-filter & rensa borstvals","intervalDays":30,"lastDone":null,"notes":"Inget diskmedel. Torka filtret minst 24 h!"},
-    {"id":"t21","itemId":"#38","category":"Städ/AC","title":"Kolla gummilock på SilverCrest SRAT 4","intervalDays":30,"lastDone":null,"notes":"Håll laddporten ren & torr."},
-    {"id":"t22","itemId":"#50","category":"Städ/AC","title":"Skölj filter i Electrolux AC (i säsong)","intervalDays":30,"lastDone":null,"notes":"Ljummet vatten, låt torka helt."},
-    {"id":"t23","itemId":"#31","category":"Verkstad/Kontor","title":"Rengör P1S kolstavar (IPA) + smörj Z","intervalDays":30,"lastDone":null,"notes":"SMÖRJ ALDRIG kolstavarna!"},
-    {"id":"t24","itemId":"#35","category":"Verkstad/Kontor","title":"Skriv ut testark på Canon TS5055","intervalDays":30,"lastDone":null,"notes":"Hindrar intorkade munstycken."},
-    {"id":"t25","itemId":"#33","category":"Dator/Gaming","title":"Torka TV, 4 skärmar & tangentbord","intervalDays":30,"lastDone":null,"notes":"Torr mikrofiberduk, ingen fönsterputs."},
-    {"id":"t26","itemId":"#32","category":"Dator/Gaming","title":"Uppdatera SteamOS & kolla temperaturer","intervalDays":30,"lastDone":null,"notes":"MangoHud under spel."},
-    {"id":"t27","itemId":"H01","category":"Lägenhet","title":"Rensa hår/damm i badrummets golvbrunn","intervalDays":30,"lastDone":null,"notes":"Enkel översyn (djuprens halvårsvis)."},
-    {"id":"t28","itemId":"#42","category":"Mobil/Cykel","title":"Kolla däcktryck & bromsar på elcykel","intervalDays":30,"lastDone":null,"notes":"Under cykelsäsong."},
-    {"id":"t29","itemId":"#03","category":"Kök","title":"Avkalka Moccamaster (~100 bryggningar)","intervalDays":90,"lastDone":null,"notes":"Avkalkningsmedel för kaffebryggare."},
-    {"id":"t30","itemId":"#07","category":"Kök","title":"Rengör Electrolux ugn & plåtar","intervalDays":90,"lastDone":null,"notes":"Kolla även fett på innerglaset."},
-    {"id":"t31","itemId":"#02","category":"Kök","title":"Rengör/inspektera Philips blenderpackning","intervalDays":90,"lastDone":null,"notes":"Skruva loss knivenheten i botten."},
-    {"id":"t32","itemId":"#10","category":"Kök","title":"Töm & skölj ur isbehållaren","intervalDays":90,"lastDone":null,"notes":"LIFT TO REMOVE. Kolla matarskruv."},
-    {"id":"t33","itemId":"#45","category":"Kök","title":"Djuprengör Franke diskho","intervalDays":90,"lastDone":null,"notes":"Mild bakpulverpasta/rostfritt-puts."},
-    {"id":"t34","itemId":"#30","category":"Badrum/Tvätt","title":"Rensa pumpfilter på Hisense tvätt/tork","intervalDays":90,"lastDone":null,"notes":"Liten lucka nere, ha låg form + handduk redo!"},
-    {"id":"t35","itemId":"#29","category":"Badrum/Tvätt","title":"Avkalka taksil & handdusch","intervalDays":90,"lastDone":null,"notes":"30–60 min i utspädd ättika/citronsyra."},
-    {"id":"t36","itemId":"#39","category":"Badrum/Tvätt","title":"Kör Calc Clean på ångstrykjärn","intervalDays":90,"lastDone":null,"notes":"Över diskhon med urdragen sladd."},
-    {"id":"t37","itemId":"#31","category":"Verkstad/Kontor","title":"Byt P1S kolfilter & torka AMS kiselgel","intervalDays":90,"lastDone":null,"notes":"Oftare om du skriver ABS/ASA."},
-    {"id":"t38","itemId":"#21","category":"Ljud/Spel","title":"Dammsug PS3 Slim & Nintendo Switch ventiler","intervalDays":90,"lastDone":null,"notes":"Håll luftvägarna rena."},
-    {"id":"t39","itemId":"#18","category":"Ljud/Spel","title":"Dammtorka Stanmore II, skanner & lampor","intervalDays":90,"lastDone":null,"notes":"Torr mjuk duk."},
-    {"id":"t40","itemId":"#42","category":"Mobil/Cykel","title":"Underhållsladda elcykelbatteri (50–70%)","intervalDays":90,"lastDone":null,"notes":"Om den står avställd."},
-    {"id":"t41","itemId":"H01","category":"Lägenhet","title":"Testa brandvarnare & torka ventiler","intervalDays":90,"lastDone":null,"notes":"Testknapp + dammsug runt galler."},
-    {"id":"t42","itemId":"L01","category":"Plagg","tag":"Latex","title":"Lufta & inspektera lagrade latexplagg","intervalDays":90,"lastDone":null,"notes":"Kolla klibbighet, sprickor & missfärgning. Bättra på silikon/talk."},
-    {"id":"t43","itemId":"#10","category":"Kök","title":"Byt vattenfilter Samsung kyl/frys","intervalDays":180,"lastDone":null,"notes":"DA29-10105J / HAFEX/EXP (om vattnet används)."},
-    {"id":"t44","itemId":"#44","category":"Kök/VVS","title":"Rensa vattenlåsets bottenkopp (diskbänk)","intervalDays":180,"lastDone":null,"notes":"Hink under! Kolla packningen."},
-    {"id":"t45","itemId":"#28","category":"Badrum/Tvätt","title":"Avkalka tvättställsblandarens strålsamlare","intervalDays":180,"lastDone":null,"notes":"Lägg trasa mellan tång och krom."},
-    {"id":"t46","itemId":"#29","category":"Badrum/Tvätt","title":"Motionera duschblandarens skållningsskydd","intervalDays":180,"lastDone":null,"notes":"Vrid kallt ↔ varmt några gånger."},
-    {"id":"t47","itemId":"#43","category":"Kök","title":"Kontrollera slangar & lister (disk/tvätt)","intervalDays":180,"lastDone":null,"notes":"Känn att alla kopplingar är helt torra."},
-    {"id":"t48","itemId":"#11","category":"Kök","title":"Kolla elvisp & OBH-grill (sladd/springor)","intervalDays":180,"lastDone":null,"notes":"Dammsug ventilationsspringor."},
-    {"id":"t49","itemId":"#32","category":"Dator/Gaming","title":"Blås ur PC, AIO-radiator & PS5 dust catchers","intervalDays":180,"lastDone":null,"notes":"Håll fast fläktbladen när du blåser!"},
-    {"id":"t50","itemId":"#25","category":"Ljud/Spel","title":"Ladda Nintendo Switch (mot djupurladdning)","intervalDays":180,"lastDone":null,"notes":"Minst var 6:e månad!"},
-    {"id":"t51","itemId":"#41","category":"Mobil/Cykel","title":"Ladda (50–60%) & uppdatera Redmi 15 5G","intervalDays":180,"lastDone":null,"notes":"Backup-mobil redo vid behov."},
-    {"id":"t52","itemId":"#52","category":"Städ/AC","title":"Byt backupbatteri & kör 7ES7-test (Sonic Bomb)","intervalDays":180,"lastDone":null,"notes":"Håll inne Snooze + Time i 3 sek."},
-    {"id":"t53","itemId":"#31","category":"Verkstad/Kontor","title":"Kolla remspänning & PTFE-slangar (P1S/AMS)","intervalDays":180,"lastDone":null,"notes":"Kolla slitagehål."},
-    {"id":"t54","itemId":"#36","category":"Djur","title":"Kontrollera/byt UVB-lampor (6–12 mån)","intervalDays":180,"lastDone":null,"notes":"Tappar UVB även om de lyser!"},
-    {"id":"t55","itemId":"#22","category":"Ljud/Spel","title":"Underhållsladda Pulse Elite & SRAT 4","intervalDays":180,"lastDone":null,"notes":"Rensa även laddportar (ROG Spatha / 4-USE)."},
-    {"id":"t56","itemId":"#42","category":"Mobil/Cykel","title":"Smörj kedja & kolla växlar på elcykel","intervalDays":180,"lastDone":null,"notes":"Håll rent från grus & rost."},
-    {"id":"t57","itemId":"H01","category":"Lägenhet","title":"Djuprensa golvbrunn + dra åt skåpbeslag","intervalDays":180,"lastDone":null,"notes":"Lyft ur vattenlåsinsats, hett vatten."},
-    {"id":"t58","itemId":"L01","category":"Plagg","tag":"Latex","title":"Kolla dragkedjor, limskarvar & påsar","intervalDays":180,"lastDone":null,"notes":"Vänd ut-och-in, kontrollera fuktfri förvaring."},
-    {"id":"t59","itemId":"#10","category":"Kök","title":"Dammsug bak/under Samsung kyl & frys","intervalDays":365,"lastDone":null,"notes":"Sparar kompressorn & el."},
-    {"id":"t60","itemId":"#44","category":"Kök/VVS","title":"Motionera Vatette kulventiler","intervalDays":365,"lastDone":null,"notes":"Vrid stängt → öppet så de ej kärvar."},
-    {"id":"t61","itemId":"#08","category":"Kök","title":"Inspektera Tovenco backspjäll & kanal","intervalDays":365,"lastDone":null,"notes":"Torka även ovansida av kåpa."},
-    {"id":"t62","itemId":"#07","category":"Kök","title":"Tvätta mellan ugnsluckans glas & kolla list","intervalDays":365,"lastDone":null,"notes":"Kolla dörrtätning."},
-    {"id":"t63","itemId":"#23","category":"El/Säkerhet","title":"Kolla proppskåp B4 & gruppförteckning","intervalDays":365,"lastDone":null,"notes":"Känn om någon propphuv är varm/missfärgad."},
-    {"id":"t64","itemId":"#50","category":"Städ/AC","title":"Vinterförvara AC: töm kondensvatten & torka","intervalDays":365,"lastDone":null,"notes":"Förvara i rum > 12 m² (R290)."},
-    {"id":"t65","itemId":"#46","category":"El/Säkerhet","title":"Batterikoll Hue V2 (CR2032) & STYRBAR (AAA)","intervalDays":365,"lastDone":null,"notes":"Samt köksvåg CR2032."},
-    {"id":"t66","itemId":"#20","category":"Ljud/Spel","title":"Dammsug kylflänsar bakpå Z-5500 & Z906 sub","intervalDays":365,"lastDone":null,"notes":"Dra ur sladdarna först."},
-    {"id":"t67","itemId":"#19","category":"Ljud/Spel","title":"Kolla Crosley NP6-nål & drivrem","intervalDays":365,"lastDone":null,"notes":"Byt nål vid raspigt ljud (~100–200 h)."},
-    {"id":"t68","itemId":"#21","category":"Ljud/Spel","title":"Kolla PS3 fläktljud & Pulse Elite kuddar","intervalDays":365,"lastDone":null,"notes":"Lyssna efter överdriven fläkt."},
-    {"id":"t69","itemId":"#42","category":"Mobil/Cykel","title":"Årsservice elcykel (bromsbelägg, ekrar, bultar)","intervalDays":365,"lastDone":null,"notes":"Kontrollera även elkontakter."},
-    {"id":"t70","itemId":"H01","category":"Lägenhet","title":"Fönsterbeslag, lister, lufta element & brandvarnarbatteri","intervalDays":365,"lastDone":null,"notes":"Byt hela brandvarnaren vart 8–10:e år."},
-    {"id":"t71","itemId":"H01","category":"Lägenhet","title":"Säkerhetskoll grenuttag & avstängningsventiler","intervalDays":365,"lastDone":null,"notes":"Inga tunga apparater i seriekopplade skarvdosor."},
-    {"id":"t72","itemId":"P01","category":"Plagg","tag":"Vardagsplagg","title":"Avnoppa stickade tröjor & vädra garderober","intervalDays":90,"lastDone":null,"notes":"Använd klädborste/noppborttagare. Skonar fibrerna."},
-    {"id":"t73","itemId":"P01","category":"Plagg","tag":"Vardagsplagg","title":"Tvätta & återimpregnera skal-/vinterjackor","intervalDays":180,"lastDone":null,"notes":"Utan sköljmedel! Återaktivera impregnering vid behov."},
-    {"id":"t74","itemId":"P01","category":"Plagg","tag":"Vardagsplagg","title":"Säsongsgarderob: tvätta före förvaring & malskydd","intervalDays":180,"lastDone":null,"notes":"Smuts drar till sig mal – använd cederträ i garderob."},
-    {"id":"t75","itemId":"P02","category":"Plagg","tag":"Skor & Läder","title":"Rengör & impregnera vardagsskor / kängor","intervalDays":30,"lastDone":null,"notes":"Torka smuts med fuktig duk; läderfett/balsam på läder."},
-    {"id":"t76","itemId":"P02","category":"Plagg","tag":"Skor & Läder","title":"Djupvård läderskor, jacka & bälten","intervalDays":180,"lastDone":null,"notes":"Borsta rent, återfukta läder & kolla sulor/snören."}
+    {
+      "id": "t01",
+      "itemId": "#43",
+      "category": "Kök",
+      "title": "Rensa bottensilar i diskmaskin",
+      "intervalDays": 7,
+      "lastDone": null,
+      "notes": "Kolla även hålen i spolarmarna."
+    },
+    {
+      "id": "t02",
+      "itemId": "#09",
+      "category": "Kök",
+      "title": "Rengör glaskeramikhäll",
+      "intervalDays": 7,
+      "lastDone": null,
+      "notes": "Hällskrapa + Vitro Care på kall häll."
+    },
+    {
+      "id": "t03",
+      "itemId": "#45",
+      "category": "Kök",
+      "title": "Torka & skölj Franke-diskhon",
+      "intervalDays": 7,
+      "lastDone": null,
+      "notes": "Rengör i borstningens riktning."
+    },
+    {
+      "id": "t04",
+      "itemId": "#06",
+      "category": "Kök",
+      "title": "Torka ur mikrovågsugn",
+      "intervalDays": 7,
+      "lastDone": null,
+      "notes": "Kolla särskilt lucklist & glimmerplatta."
+    },
+    {
+      "id": "t05",
+      "itemId": "#37",
+      "category": "Städ/AC",
+      "title": "Töm Samsung Jet 90 dammbehållare",
+      "intervalDays": 7,
+      "lastDone": null,
+      "notes": "Töm före MAX-linjen."
+    },
+    {
+      "id": "t06",
+      "itemId": "#36",
+      "category": "Djur",
+      "title": "Skölj foggertank & kolla terrarier",
+      "intervalDays": 7,
+      "lastDone": null,
+      "notes": "Endast destillerat vatten. Kolla temp/hygrometer & tyg mot lampor."
+    },
+    {
+      "id": "t07",
+      "itemId": "#31",
+      "category": "Verkstad/Kontor",
+      "title": "Diska Bambu P1S byggplatta",
+      "intervalDays": 7,
+      "lastDone": null,
+      "notes": "Varmt vatten + vanligt diskmedel."
+    },
+    {
+      "id": "t08",
+      "itemId": "#19",
+      "category": "Ljud/Spel",
+      "title": "Borsta Crosley-nål & torka skivor",
+      "intervalDays": 7,
+      "lastDone": null,
+      "notes": "Borsta nålen bakifrån→framåt."
+    },
+    {
+      "id": "t09",
+      "itemId": "#40",
+      "category": "Mobil/Cykel",
+      "title": "Backup & batterikoll Nothing Phone (2)",
+      "intervalDays": 7,
+      "lastDone": null,
+      "notes": "Säkerhetskoll: svullnad/värme."
+    },
+    {
+      "id": "t10",
+      "itemId": "#08",
+      "category": "Kök",
+      "title": "Diska Tovenco fettfilter",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "1–2×/mån i diskmaskin eller hett diskvatten."
+    },
+    {
+      "id": "t11",
+      "itemId": "#01",
+      "category": "Kök",
+      "title": "Avkalka Moulinex vattenkokare",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "0,5 L 8% ättika 1 h eller 25 g citronsyra 15 min."
+    },
+    {
+      "id": "t12",
+      "itemId": "#05",
+      "category": "Kök",
+      "title": "Torka fett från Air Fryer-element",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Sval & urdragen."
+    },
+    {
+      "id": "t13",
+      "itemId": "#15",
+      "category": "Kök",
+      "title": "Töm smulbricka på brödrost",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Urdragen."
+    },
+    {
+      "id": "t14",
+      "itemId": "#43",
+      "category": "Kök",
+      "title": "Kör diskmaskin 70° / maskinrengöring",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Löser upp fettavlagringar."
+    },
+    {
+      "id": "t15",
+      "itemId": "#10",
+      "category": "Kök",
+      "title": "Torka kyl-/fryslister & kolla luftflöde",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Se till att påsar ej täpper till under ismaskinen."
+    },
+    {
+      "id": "t16",
+      "itemId": "#30",
+      "category": "Badrum/Tvätt",
+      "title": "Kör Hisense Drum Clean (90°)",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Motverkar dålig lukt & mögel."
+    },
+    {
+      "id": "t17",
+      "itemId": "#28",
+      "category": "Badrum/Tvätt",
+      "title": "Lyft & rensa tvättställets bottenventil",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Ta bort hår & tvålrester."
+    },
+    {
+      "id": "t18",
+      "itemId": "#29",
+      "category": "Badrum/Tvätt",
+      "title": "Gnugga silikonmunstycken på takdusch",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Lossar kalkavlagringar."
+    },
+    {
+      "id": "t19",
+      "itemId": "#27",
+      "category": "Badrum/Tvätt",
+      "title": "Kolla att Nautic-toaletten inte rinner",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Lyssna & kika på porslinets bakkant."
+    },
+    {
+      "id": "t20",
+      "itemId": "#37",
+      "category": "Städ/AC",
+      "title": "Tvätta Jet 90-filter & rensa borstvals",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Inget diskmedel. Torka filtret minst 24 h!"
+    },
+    {
+      "id": "t21",
+      "itemId": "#38",
+      "category": "Städ/AC",
+      "title": "Kolla gummilock på SilverCrest SRAT 4",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Håll laddporten ren & torr."
+    },
+    {
+      "id": "t22",
+      "itemId": "#50",
+      "category": "Städ/AC",
+      "title": "Skölj filter i Electrolux AC (i säsong)",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Ljummet vatten, låt torka helt."
+    },
+    {
+      "id": "t23",
+      "itemId": "#31",
+      "category": "Verkstad/Kontor",
+      "title": "Rengör P1S kolstavar (IPA) + smörj Z",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "SMÖRJ ALDRIG kolstavarna!"
+    },
+    {
+      "id": "t24",
+      "itemId": "#35",
+      "category": "Verkstad/Kontor",
+      "title": "Skriv ut testark på Canon TS5055",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Hindrar intorkade munstycken."
+    },
+    {
+      "id": "t25",
+      "itemId": "#33",
+      "category": "Dator/Gaming",
+      "title": "Torka TV, 4 skärmar & tangentbord",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Torr mikrofiberduk, ingen fönsterputs."
+    },
+    {
+      "id": "t26",
+      "itemId": "#32",
+      "category": "Dator/Gaming",
+      "title": "Uppdatera SteamOS & kolla temperaturer",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "MangoHud under spel."
+    },
+    {
+      "id": "t27",
+      "itemId": "H01",
+      "category": "Lägenhet",
+      "title": "Rensa hår/damm i badrummets golvbrunn",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Enkel översyn (djuprens halvårsvis)."
+    },
+    {
+      "id": "t28",
+      "itemId": "#42",
+      "category": "Mobil/Cykel",
+      "title": "Kolla däcktryck & bromsar på elcykel",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Under cykelsäsong."
+    },
+    {
+      "id": "t29",
+      "itemId": "#03",
+      "category": "Kök",
+      "title": "Avkalka Moccamaster (~100 bryggningar)",
+      "intervalDays": 90,
+      "lastDone": null,
+      "notes": "Avkalkningsmedel för kaffebryggare."
+    },
+    {
+      "id": "t30",
+      "itemId": "#07",
+      "category": "Kök",
+      "title": "Rengör Electrolux ugn & plåtar",
+      "intervalDays": 90,
+      "lastDone": null,
+      "notes": "Kolla även fett på innerglaset."
+    },
+    {
+      "id": "t31",
+      "itemId": "#02",
+      "category": "Kök",
+      "title": "Rengör/inspektera Philips blenderpackning",
+      "intervalDays": 90,
+      "lastDone": null,
+      "notes": "Skruva loss knivenheten i botten."
+    },
+    {
+      "id": "t32",
+      "itemId": "#10",
+      "category": "Kök",
+      "title": "Töm & skölj ur isbehållaren",
+      "intervalDays": 90,
+      "lastDone": null,
+      "notes": "LIFT TO REMOVE. Kolla matarskruv."
+    },
+    {
+      "id": "t33",
+      "itemId": "#45",
+      "category": "Kök",
+      "title": "Djuprengör Franke diskho",
+      "intervalDays": 90,
+      "lastDone": null,
+      "notes": "Mild bakpulverpasta/rostfritt-puts."
+    },
+    {
+      "id": "t34",
+      "itemId": "#30",
+      "category": "Badrum/Tvätt",
+      "title": "Rensa pumpfilter på Hisense tvätt/tork",
+      "intervalDays": 90,
+      "lastDone": null,
+      "notes": "Liten lucka nere, ha låg form + handduk redo!"
+    },
+    {
+      "id": "t35",
+      "itemId": "#29",
+      "category": "Badrum/Tvätt",
+      "title": "Avkalka taksil & handdusch",
+      "intervalDays": 90,
+      "lastDone": null,
+      "notes": "30–60 min i utspädd ättika/citronsyra."
+    },
+    {
+      "id": "t36",
+      "itemId": "#39",
+      "category": "Badrum/Tvätt",
+      "title": "Kör Calc Clean på ångstrykjärn",
+      "intervalDays": 90,
+      "lastDone": null,
+      "notes": "Över diskhon med urdragen sladd."
+    },
+    {
+      "id": "t37",
+      "itemId": "#31",
+      "category": "Verkstad/Kontor",
+      "title": "Byt P1S kolfilter & torka AMS kiselgel",
+      "intervalDays": 90,
+      "lastDone": null,
+      "notes": "Oftare om du skriver ABS/ASA."
+    },
+    {
+      "id": "t38",
+      "itemId": "#21",
+      "category": "Ljud/Spel",
+      "title": "Dammsug PS3 Slim & Nintendo Switch ventiler",
+      "intervalDays": 90,
+      "lastDone": null,
+      "notes": "Håll luftvägarna rena."
+    },
+    {
+      "id": "t39",
+      "itemId": "#18",
+      "category": "Ljud/Spel",
+      "title": "Dammtorka Stanmore II, skanner & lampor",
+      "intervalDays": 90,
+      "lastDone": null,
+      "notes": "Torr mjuk duk."
+    },
+    {
+      "id": "t40",
+      "itemId": "#42",
+      "category": "Mobil/Cykel",
+      "title": "Underhållsladda elcykelbatteri (50–70%)",
+      "intervalDays": 90,
+      "lastDone": null,
+      "notes": "Om den står avställd."
+    },
+    {
+      "id": "t41",
+      "itemId": "H01",
+      "category": "Lägenhet",
+      "title": "Testa brandvarnare & torka ventiler",
+      "intervalDays": 90,
+      "lastDone": null,
+      "notes": "Testknapp + dammsug runt galler."
+    },
+    {
+      "id": "t42",
+      "itemId": "L01",
+      "category": "Plagg",
+      "tag": "Latex",
+      "title": "Lufta & inspektera lagrade latexplagg",
+      "intervalDays": 90,
+      "lastDone": null,
+      "notes": "Kolla klibbighet, sprickor & missfärgning. Bättra på silikon/talk."
+    },
+    {
+      "id": "t43",
+      "itemId": "#10",
+      "category": "Kök",
+      "title": "Byt vattenfilter Samsung kyl/frys",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "DA29-10105J / HAFEX/EXP (om vattnet används)."
+    },
+    {
+      "id": "t44",
+      "itemId": "#44",
+      "category": "Kök/VVS",
+      "title": "Rensa vattenlåsets bottenkopp (diskbänk)",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Hink under! Kolla packningen."
+    },
+    {
+      "id": "t45",
+      "itemId": "#28",
+      "category": "Badrum/Tvätt",
+      "title": "Avkalka tvättställsblandarens strålsamlare",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Lägg trasa mellan tång och krom."
+    },
+    {
+      "id": "t46",
+      "itemId": "#29",
+      "category": "Badrum/Tvätt",
+      "title": "Motionera duschblandarens skållningsskydd",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Vrid kallt ↔ varmt några gånger."
+    },
+    {
+      "id": "t47",
+      "itemId": "#43",
+      "category": "Kök",
+      "title": "Kontrollera slangar & lister (disk/tvätt)",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Känn att alla kopplingar är helt torra."
+    },
+    {
+      "id": "t48",
+      "itemId": "#11",
+      "category": "Kök",
+      "title": "Kolla elvisp & OBH-grill (sladd/springor)",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Dammsug ventilationsspringor."
+    },
+    {
+      "id": "t49",
+      "itemId": "#32",
+      "category": "Dator/Gaming",
+      "title": "Blås ur PC, AIO-radiator & PS5 dust catchers",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Håll fast fläktbladen när du blåser!"
+    },
+    {
+      "id": "t50",
+      "itemId": "#25",
+      "category": "Ljud/Spel",
+      "title": "Ladda Nintendo Switch (mot djupurladdning)",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Minst var 6:e månad!"
+    },
+    {
+      "id": "t51",
+      "itemId": "#41",
+      "category": "Mobil/Cykel",
+      "title": "Ladda (50–60%) & uppdatera Redmi 15 5G",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Backup-mobil redo vid behov."
+    },
+    {
+      "id": "t52",
+      "itemId": "#52",
+      "category": "Städ/AC",
+      "title": "Byt backupbatteri & kör 7ES7-test (Sonic Bomb)",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Håll inne Snooze + Time i 3 sek."
+    },
+    {
+      "id": "t53",
+      "itemId": "#31",
+      "category": "Verkstad/Kontor",
+      "title": "Kolla remspänning & PTFE-slangar (P1S/AMS)",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Kolla slitagehål."
+    },
+    {
+      "id": "t54",
+      "itemId": "#36",
+      "category": "Djur",
+      "title": "Kontrollera/byt UVB-lampor (6–12 mån)",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Tappar UVB även om de lyser!"
+    },
+    {
+      "id": "t55",
+      "itemId": "#22",
+      "category": "Ljud/Spel",
+      "title": "Underhållsladda Pulse Elite & SRAT 4",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Rensa även laddportar (ROG Spatha / 4-USE)."
+    },
+    {
+      "id": "t56",
+      "itemId": "#42",
+      "category": "Mobil/Cykel",
+      "title": "Smörj kedja & kolla växlar på elcykel",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Håll rent från grus & rost."
+    },
+    {
+      "id": "t57",
+      "itemId": "H01",
+      "category": "Lägenhet",
+      "title": "Djuprensa golvbrunn + dra åt skåpbeslag",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Lyft ur vattenlåsinsats, hett vatten."
+    },
+    {
+      "id": "t58",
+      "itemId": "L01",
+      "category": "Plagg",
+      "tag": "Latex",
+      "title": "Kolla dragkedjor, limskarvar & påsar",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Vänd ut-och-in, kontrollera fuktfri förvaring."
+    },
+    {
+      "id": "t59",
+      "itemId": "#10",
+      "category": "Kök",
+      "title": "Dammsug bak/under Samsung kyl & frys",
+      "intervalDays": 365,
+      "lastDone": null,
+      "notes": "Sparar kompressorn & el."
+    },
+    {
+      "id": "t60",
+      "itemId": "#44",
+      "category": "Kök/VVS",
+      "title": "Motionera Vatette kulventiler",
+      "intervalDays": 365,
+      "lastDone": null,
+      "notes": "Vrid stängt → öppet så de ej kärvar."
+    },
+    {
+      "id": "t61",
+      "itemId": "#08",
+      "category": "Kök",
+      "title": "Inspektera Tovenco backspjäll & kanal",
+      "intervalDays": 365,
+      "lastDone": null,
+      "notes": "Torka även ovansida av kåpa."
+    },
+    {
+      "id": "t62",
+      "itemId": "#07",
+      "category": "Kök",
+      "title": "Tvätta mellan ugnsluckans glas & kolla list",
+      "intervalDays": 365,
+      "lastDone": null,
+      "notes": "Kolla dörrtätning."
+    },
+    {
+      "id": "t63",
+      "itemId": "#23",
+      "category": "El/Säkerhet",
+      "title": "Kolla proppskåp B4 & gruppförteckning",
+      "intervalDays": 365,
+      "lastDone": null,
+      "notes": "Känn om någon propphuv är varm/missfärgad."
+    },
+    {
+      "id": "t64",
+      "itemId": "#50",
+      "category": "Städ/AC",
+      "title": "Vinterförvara AC: töm kondensvatten & torka",
+      "intervalDays": 365,
+      "lastDone": null,
+      "notes": "Förvara i rum > 12 m² (R290)."
+    },
+    {
+      "id": "t65",
+      "itemId": "#46",
+      "category": "El/Säkerhet",
+      "title": "Batterikoll Hue V2 (CR2032) & STYRBAR (AAA)",
+      "intervalDays": 365,
+      "lastDone": null,
+      "notes": "Samt köksvåg CR2032."
+    },
+    {
+      "id": "t66",
+      "itemId": "#20",
+      "category": "Ljud/Spel",
+      "title": "Dammsug kylflänsar bakpå Z-5500 & Z906 sub",
+      "intervalDays": 365,
+      "lastDone": null,
+      "notes": "Dra ur sladdarna först."
+    },
+    {
+      "id": "t67",
+      "itemId": "#19",
+      "category": "Ljud/Spel",
+      "title": "Kolla Crosley NP6-nål & drivrem",
+      "intervalDays": 365,
+      "lastDone": null,
+      "notes": "Byt nål vid raspigt ljud (~100–200 h)."
+    },
+    {
+      "id": "t68",
+      "itemId": "#21",
+      "category": "Ljud/Spel",
+      "title": "Kolla PS3 fläktljud & Pulse Elite kuddar",
+      "intervalDays": 365,
+      "lastDone": null,
+      "notes": "Lyssna efter överdriven fläkt."
+    },
+    {
+      "id": "t69",
+      "itemId": "#42",
+      "category": "Mobil/Cykel",
+      "title": "Årsservice elcykel (bromsbelägg, ekrar, bultar)",
+      "intervalDays": 365,
+      "lastDone": null,
+      "notes": "Kontrollera även elkontakter."
+    },
+    {
+      "id": "t70",
+      "itemId": "H01",
+      "category": "Lägenhet",
+      "title": "Fönsterbeslag, lister, lufta element & brandvarnarbatteri",
+      "intervalDays": 365,
+      "lastDone": null,
+      "notes": "Byt hela brandvarnaren vart 8–10:e år."
+    },
+    {
+      "id": "t71",
+      "itemId": "H01",
+      "category": "Lägenhet",
+      "title": "Säkerhetskoll grenuttag & avstängningsventiler",
+      "intervalDays": 365,
+      "lastDone": null,
+      "notes": "Inga tunga apparater i seriekopplade skarvdosor."
+    },
+    {
+      "id": "t72",
+      "itemId": "P01",
+      "category": "Plagg",
+      "tag": "Vardagsplagg",
+      "title": "Avnoppa stickade tröjor & vädra garderober",
+      "intervalDays": 90,
+      "lastDone": null,
+      "notes": "Använd klädborste/noppborttagare. Skonar fibrerna."
+    },
+    {
+      "id": "t73",
+      "itemId": "P01",
+      "category": "Plagg",
+      "tag": "Vardagsplagg",
+      "title": "Tvätta & återimpregnera skal-/vinterjackor",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Utan sköljmedel! Återaktivera impregnering vid behov."
+    },
+    {
+      "id": "t74",
+      "itemId": "P01",
+      "category": "Plagg",
+      "tag": "Vardagsplagg",
+      "title": "Säsongsgarderob: tvätta före förvaring & malskydd",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Smuts drar till sig mal – använd cederträ i garderob."
+    },
+    {
+      "id": "t75",
+      "itemId": "P02",
+      "category": "Plagg",
+      "tag": "Skor & Läder",
+      "title": "Rengör & impregnera vardagsskor / kängor",
+      "intervalDays": 30,
+      "lastDone": null,
+      "notes": "Torka smuts med fuktig duk; läderfett/balsam på läder."
+    },
+    {
+      "id": "t76",
+      "itemId": "P02",
+      "category": "Plagg",
+      "tag": "Skor & Läder",
+      "title": "Djupvård läderskor, jacka & bälten",
+      "intervalDays": 180,
+      "lastDone": null,
+      "notes": "Borsta rent, återfukta läder & kolla sulor/snören."
+    }
   ],
   "shopping": [
-    {"id":"m01","room":"Kök","name":"Osram Halostar Starlite 10W G4 12V (4000 h)","priority":1,"qty":4,"price":"fr. ~26 kr/st","tags":["Underhåll","Belysning","#17"],"url":"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOWu0q8WuWq5TUZ4ypTvKoCWueXE39qLpwWwRc2Y7oRNaGmQoZtQJKk0GoVjtfT_CHkiONI9d0WAriNnt3MDao0xGtGgQb6QjSVOCaVRGtfhWV_736714gN53FSgo0eCL9TEfuSk2n3qm47Q==","note":"Till #17 Loevschall SET70-D (4× max 10 W = 40 W). 4 000 h brinntid. Montera med papper (ej fingrar)."},
-    {"id":"m02","room":"Kök","name":"Samsung DA29-10105J Vattenfilterpatron","priority":1,"qty":1,"price":"fr. 280 kr","tags":["Underhåll","Reservdel","#10"],"url":"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvNvO2RXnXjw2klq_ud5aUmUhqijs-rv2nlUUNlr5yUmnXp5hMPXnumOSu8WNVZ_tWaO3vay6ZWCXmNhPU_2wVUcSRetDH5sir2viDUBzGCOprOUAdJIMDCE7DotZdaS1eJ_Y=","note":"Till #10 Samsung RS67N8211S9 kyl/frys. Byts var 6:e mån."},
-    {"id":"m03","room":"Kök","name":"Glashällsskrapa (Clas Ohlson)","priority":1,"qty":1,"price":"","tags":["Underhåll","Rengöring","#09"],"url":"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErgfBleiWxasuR7vrVz6yLnpSgmHNrAiUGjgOXTXhVBtPEGn9DmscCX4l2tSrNRAS1S_5Eg8nOFn6u-EwDpt6fiMqDwXihRFU2TPkwVBT0iZp0qycKCuaGgdP0j0EEHOZQvYaSKEEg=","note":"Till #09 Electrolux glaskeramikhäll – ta bort vit beläggning (kall häll!)."},
-    {"id":"m04","room":"Kök","name":"Electrolux Vitro Care Hällrengöring M3HCC301 (300 ml)","priority":1,"qty":1,"price":"fr. 99 kr","tags":["Underhåll","Rengöring","#09"],"url":"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMx_4kdkH3vqSSWIepV3bmPXe8zgEhsenl62jLbAjTizKdpaKSjPUoQNcNWA7Er6Ld5VgsCQJvo4vvCUuQbkavUNBsIhEUi2rT4m_mrWCdyTXBNo9jq_Uz3x2k5t8s-vbF8Y=","note":"Till #09 Electrolux-häll – polerar & skyddar glaset."},
-    {"id":"m05","room":"El","name":"Diazed DII Reservproppar (6A, 10A, 16A 5-pack)","priority":2,"qty":3,"price":"ca 29 kr/pk","tags":["Underhåll","Säkerhet","#23"],"url":"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKbN4AYFJEJLVUlIop-_3fGIAscdx3mU-MS1GPz2woeD3goQFSdCmRf9bTwh9d6avx19uXfwTJdRKQZBbvIba6RkkEBiUl9zUButu8FqwF5nToNonnJsQSdGXYff5w9ZOahog5ZfY3vmY8EFN7jLKtQn7s1HJkhUt9eTNCi4_eizQ12w==","note":"Till #23 Diazed proppskåp B4 (köp 6A grön, 10A röd, 16A grå – byt EJ passdelar själv)."},
-    {"id":"m06","room":"Djur","name":"Hamron Avmineraliserat vatten 5 L (Jula)","priority":3,"qty":1,"price":"39,90 kr","tags":["Underhåll","Förbrukning","#36","#39"],"url":"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkU-oDeAQub7TWwwNUmAm6F5oS6IXacuFVg8i35ozejLNFoXlIkMhQEw2T_ZlT8JFKYWIDDeOAS4xXC9wmSucAPS3al3NAqRwXqQT1EzU4gtwCehKhze-MA9E_b7hfFedgMI2lZFh9d63wjn5LCiBmrT9xqAQrGM-z0YuTmmxdNDhByIG6QYUVw9g33WNij_qEXBmD7iSjLbPz80iTTTSdXg-r1vzqePTKptQ=","note":"Till #36 fogger & #39 ångstrykjärn."},
-    {"id":"m07","room":"Djur","name":"Demineraliserat vatten 5 L (Biltema, alt.)","priority":3,"qty":1,"price":"","tags":["Underhåll","Förbrukning","#36","#39"],"url":"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbU8gYTwcKEwASYCT7nXZEtktU3mNhsHxpJg9QtrBBGySwDE4s7e6MyYQNdfJgmdZ6L9EPYtCLYpmZctYjdpXNUTMJQ011FoUkerQGTYwCx60fyaa8syjR2Ca1VvWj9NaNyX691DjVxVIjDqCI1wW2PtkhHreXChFYd3fVFAhl9_SoE81YacN6X759wT-tys3wSCD8YVJtyKfAH6U=","note":"Alt. till Jula – #36 fogger & #39 ångstrykjärn."},
-    {"id":"m08","room":"Dator","name":"Plexgear CC1000 Luftdammare (uppladdningsbar)","priority":3,"qty":1,"price":"499,90 kr","tags":["Underhåll","Rengöring","#32","#24"],"url":"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF89kCUpD3xe5UiFnCwCrhYkXkwwbVriYUH6ZrCD9tvBn_EidkYQLJ5EjXEiQid4_dQRHOiQzYjDhSGUdLc6Zcfe3YxyBjs_Dh1d3QvxZ8b4vHS5pyBH9SCweikt4W3tbIdvOjuVc1gtSaPkaFuGCzivcW1f_rchWFqgpIT5hWdXhBGuzagvyYnoprri7Nk-AKPZng6uizDlxgSFB6gVmkhleAVys44","note":"Till #32 PC/AIO, #24 PS5, #21 PS3, #25 Switch & #34 KBD."},
-    {"id":"m09","room":"Plagg","name":"Vivishine Latex Shine & Care 150 ml","priority":5,"qty":1,"price":"","tags":["Latex","Underhåll","Framtid"],"url":"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyz82r4QtxHIGCMnYZd7eCQ75oL0XHJu4qkWZKFgeoHm3T9j7k_CYx7Y3L6iBrSXFOVw0H4_b9PrrbOcH4epuyMaAtUmRJPWoLE-k2WWupH96Q9Pj5KH_MtRbe3V8KNPxuqHYK-fFrsl4bnMmrtr0av6C5sYlEETdDw==","note":"Till L01 Latexplagg. Använd även plast-/trägalgar & mörka påsar."},
-    {"id":"s01","room":"Djur","name":"Auggie Nameplate","priority":2,"qty":1,"price":"99,80 SEK","tags":["Terrarium","Namnskylt"],"url":"https://www.etsy.com/se-en/listing/1881429713/personalized-chinese-cave-gecko-species?ref=user_profile&variation0=5166594166&variation1=5166594162","note":""},
-    {"id":"s02","room":"Djur","name":"Tim Nameplate (Leopard Gecko)","priority":2,"qty":1,"price":"99,80 SEK","tags":["Terrarium","Namnskylt"],"url":"https://www.etsy.com/se-en/listing/1859253838/personalized-leopard-gecko-species-label?ref=user_profile&variation0=5126485790&variation1=5236370931","note":""},
-    {"id":"s03","room":"Djur","name":"Crested Gecko Species Label","priority":2,"qty":1,"price":"99,80 SEK","tags":["Terrarium","Namnskylt"],"url":"https://www.etsy.com/se-en/listing/1873448081/personalized-crested-gecko-species-label?ref=user_profile&variation0=5257198420&variation1=5101137095","note":"Tim Nameplate"},
-    {"id":"s04","room":"Sovrum","name":"HUGAD Gardinstång - vit 120–210 cm","priority":3,"qty":3,"price":"75,00 SEK","tags":["Inredning","IKEA"],"url":"https://www.ikea.com/se/sv/p/hugad-gardinstang-vit-10217141/","note":""},
-    {"id":"s05","room":"Sovrum","name":"BETYDLIG Vägg-/takfäste - vit","priority":3,"qty":3,"price":"20,00 SEK","tags":["Inredning","IKEA"],"url":"https://www.ikea.com/se/sv/p/betydlig-vaegg-takfaeste-vit-30219889/","note":""},
-    {"id":"s06","room":"Sovrum","name":"RAFFIG Ändknoppar, 1 par - vit","priority":3,"qty":3,"price":"20,00 SEK","tags":["Inredning","IKEA"],"url":"https://www.ikea.com/se/sv/p/raffig-aendknoppar-1-par-vit-50217182/","note":""},
-    {"id":"s07","room":"Sovrum","name":"Matta Sovrum (Avant ryamatta)","priority":2,"qty":1,"price":"1 795,00 SEK","tags":["Inredning","Mio"],"url":"https://www.mio.se/p/avant-ryamatta/442395?id=M2171809","note":""},
-    {"id":"s08","room":"Sovrum","name":"Pax Garderob","priority":2,"qty":1,"price":"10 679 SEK","tags":["Förvaring","IKEA"],"url":"https://www.ikea.com/addon-app/storageone/pax/web/latest/se/sv/?storeId=106&vpcSource=clipboard#/vpc/VTMGVF","note":"Sparad Pax-konfiguration"},
-    {"id":"s09","room":"Kontor","name":"E-handelslåda 310×230×160 mm","priority":4,"qty":1,"price":"21 kr","tags":["Frakt","Förpackning"],"url":"https://www.officedepot.se/produkter/packa-skicka/wellpapp-lador-kartonger/lador-kartonger/e-handelslada-310x230x160-mm-8564085","note":"Löpande behov"},
-    {"id":"s10","room":"Kontor","name":"E-handelslåda 213×153×109 mm","priority":4,"qty":10,"price":"13,99 kr","tags":["Frakt","Förpackning"],"url":"https://www.officedepot.se/produkter/packa-skicka/wellpapp-lador-kartonger/lador-kartonger/e-handelslada-213x153x109-mm-8564087","note":""},
-    {"id":"s11","room":"Kontor","name":"Wellpapprulle 10 cm × 75 m","priority":4,"qty":1,"price":"98,75 kr/st","tags":["Frakt","Förpackning"],"url":"https://www.officedepot.se/produkter/packa-skicka/omslag-stotdampning/stotdampning/wellpapprulle-10-cm-x-75-meter-2580490","note":""},
-    {"id":"s12","room":"Kontor","name":"Lilla Gummibandspaketet 6 st | Gymgrossisten","priority":3,"qty":1,"price":"890 kr","tags":["Träning"],"url":"https://www.gymgrossisten.com/lilla-gummibandspaketet-6st/SETSTAR2.html","note":""},
-    {"id":"s13","room":"Kontor","name":"3D PU Stone väggpanel Black 60×120×5 cm","priority":2,"qty":2,"price":"249,00 SEK","tags":["Inredning","Vägg"],"url":"https://garoff-decor.com/kategorie/3372-3d-pu-stone-vaggpanel-black-60x120x5cm.html","note":""},
-    {"id":"s14","room":"Kontor","name":"Monteringslim för paneler 300 ml","priority":2,"qty":2,"price":"79,00 SEK","tags":["Inredning","Lim"],"url":"https://garoff-decor.com/monteringslim/2628-monteringslim-foer-paneler-300ml.html","note":""},
-    {"id":"s15","room":"Kontor","name":"Light Kit – LEGO Barad-dûr 10333","priority":2,"qty":1,"price":"£46.00","tags":["LEGO","Belysning"],"url":"https://gameofbricks.eu/products/lego-the-lord-of-the-rings-barad-dur-10333-light-kit?srsltid=AfmBOoqubtDm_Lz0BbmiPlPGn5vrcfajONKaNjG2IMvNVc_X-Gk2x_IJ","note":""},
-    {"id":"s16","room":"Kontor","name":"One Piece Box Set 2: Skypiea & Water Seven","priority":2,"qty":1,"price":"2 195 SEK","tags":["Manga","Samling"],"url":"https://www.adlibris.com/sv/bok/one-piece-box-set-2-skypiea-and-water-seven-9781421576060","note":""},
-    {"id":"s17","room":"Kontor","name":"One Piece Box Set 3: Thriller Bark to New World","priority":2,"qty":1,"price":"2 254 SEK","tags":["Manga","Samling"],"url":"https://www.adlibris.com/sv/bok/one-piece-box-set-3-thriller-bark-to-new-world-9781421590523","note":""},
-    {"id":"s18","room":"Kontor","name":"One Piece Box Set 4: Dressrosa to Reverie","priority":2,"qty":1,"price":"2 092 SEK","tags":["Manga","Samling"],"url":"https://www.adlibris.com/sv/bok/one-piece-box-set-4-dressrosa-to-reverie-9781974725960","note":""},
-    {"id":"s19","room":"Hall","name":"Vädringsbeslag 1224-2 inåtgående vit","priority":1,"qty":6,"price":"45,00 SEK","tags":["Beslag","Fönster"],"url":"https://www.hornbach.se/p/vadringsbeslag-1224-2-inatgaende-vit/5182893/","note":"Akut från CSV (prio 0)"},
-    {"id":"s20","room":"Städ","name":"H2O mop HD 5-i-1 Ångmopp","priority":2,"qty":1,"price":"1 799,00 SEK","tags":["Städ","Maskin"],"url":"https://www.clasohlson.com/se/H2O-mop-HD-5-i-1,-angmopp/p/44-5791","note":"Lägg till i Prylar + underhåll när du köper den!"},
-    {"id":"s21","room":"Städ","name":"SKÅDIS Förvaringstavla, kombination - svart 36×56 cm","priority":2,"qty":1,"price":"239,00 SEK","tags":["Förvaring","IKEA"],"url":"https://www.ikea.com/se/sv/p/skadis-foervaringstavla-kombination-svart-s49607714/","note":""},
-    {"id":"s22","room":"Verkstad","name":"Teleskopstativ för laserinstrument","priority":4,"qty":1,"price":"499,00 SEK","tags":["Verktyg","Jula"],"url":"https://www.jula.se/catalog/verktyg-och-maskiner/matinstrument/laserinstrument/tillbehor-till-laserinstrument/teleskopstativ-for-laserinstrument-029833/","note":""},
-    {"id":"s23","room":"Kök","name":"Halogen G4 12V 8W (10W) 2-pack","priority":4,"qty":2,"price":"39,00 SEK","tags":["Belysning","#17","Budget"],"url":"https://www.lampbutiken.se/halogen-g4-12v-8w-10w-2-pack/product_details.php/products_id/17280","note":"Billigare alt. till #17 Loevschall SET70-D (2000 h). Se m01 för 4000 h Osram!"},
-    {"id":"s24","room":"Kök","name":"HÅLLBAR Utdragbar ram för avfallssortering","priority":3,"qty":2,"price":"241,00 SEK","tags":["Förvaring","IKEA"],"url":"https://www.ikea.com/se/sv/p/hallbar-utdragbar-ram-foer-avfallssortering-ljusgra-20422853/","note":""},
-    {"id":"s25","room":"Kök","name":"HÅLLBAR Behållare med lock - ljusgrå 10 l","priority":3,"qty":1,"price":"79,00 SEK","tags":["Förvaring","IKEA"],"url":"https://www.ikea.com/se/sv/p/hallbar-behallare-med-lock-ljusgra-80398058/","note":""},
-    {"id":"s26","room":"Kök","name":"HÅLLBAR Behållare m lock f organiskt avfall 10 l","priority":3,"qty":1,"price":"79,00 SEK","tags":["Förvaring","IKEA"],"url":"https://www.ikea.com/se/sv/p/hallbar-behallare-m-lock-f-organiskt-avfall-ljusgra-80433882/","note":""},
-    {"id":"s27","room":"Kök","name":"Halogen GU4 MR11 12V 16W (20W)","priority":1,"qty":2,"price":"49,00 SEK","tags":["Underhåll","Belysning","#08"],"url":"https://www.lampbutiken.se/halogen-gu4-mr11-12v-16w-20w-/product_details.php/products_id/16626","note":"Rätt lampa till #08 Tovenco TVC-FL01 (max 20 W) – fixar LED-flimret!"},
-    {"id":"s28","room":"Kök","name":"BESTICKINSATS TBX 472×319×52 M40 mörkgrå","priority":2,"qty":3,"price":"223,00 SEK","tags":["Förvaring","Lådor"],"url":"https://www.theofils.se/bestickinsats-tbx-472x319x52-m40-morkgra/","note":""},
-    {"id":"s29","room":"Kök","name":"UPPDATERA Justerbar insats för låda - grå 40 cm","priority":2,"qty":3,"price":"79,00 SEK","tags":["Förvaring","IKEA"],"url":"https://www.ikea.com/se/sv/p/uppdatera-justerbar-insats-foer-lada-gra-50544179/","note":""},
-    {"id":"s30","room":"Kök","name":"UPPDATERA Fack för kryddburkar - antracit 20×50 cm","priority":2,"qty":1,"price":"59,00 SEK","tags":["Förvaring","IKEA"],"url":"https://www.ikea.com/se/sv/p/uppdatera-fack-foer-kryddburkar-antracit-30459978/","note":""},
-    {"id":"s31","room":"Kök","name":"UPPDATERA Knivställ - antracit 20×50 cm","priority":2,"qty":1,"price":"79,00 SEK","tags":["Förvaring","IKEA"],"url":"https://www.ikea.com/se/sv/p/uppdatera-knivstaell-antracit-80433207/","note":""},
-    {"id":"s32","room":"Airsoft","name":"Acetech VIK2 Handguard","priority":2,"qty":1,"price":"1 218,03 SEK","tags":["Airsoft","Vector"],"url":"https://www.powair6.com/en/ris/17911-acetech-vik-2-handguard-for-krytac-kriss-vector.html","note":""},
-    {"id":"s33","room":"Airsoft","name":"Bifrost Tracer unit (Acetech Thor)","priority":2,"qty":1,"price":"2 321,14 SEK","tags":["Airsoft","Vector"],"url":"https://www.powair6.com/en/supressors/17907-acetech-thor-bifrost-m-tracer-silencer-for-krytac-kriss-vector.html","note":""},
-    {"id":"s34","room":"Airsoft","name":"Sjö & Hav Mygg + Fästing Spray 75 ml","priority":2,"qty":1,"price":"113,00 SEK","tags":["Airsoft","Outdoor"],"url":"https://www.hylte-lantman.com/sjo-hav-mygg-fasting-spray-75ml","note":"Löpande behov"},
-    {"id":"s35","room":"Airsoft","name":"Balatro Blueprint Joker Holographic Credit Card","priority":2,"qty":1,"price":"$13.99","tags":["Kul","Merch"],"url":"https://www.animetowncreations.com/products/holographic-credit-card-balatro-blueprint-joker-skin?variant=46216409383127","note":""},
-    {"id":"s36","room":"Balkong","name":"Bambuvägg på rulle, 170×200 cm","priority":3,"qty":1,"price":"399,00 SEK","tags":["Inredning","Ute"],"url":"https://www.clasohlson.com/se/Bambuv%C3%A4gg-p%C3%A5-rulle,-170-x-200-cm/p/31-6194?srsltid=AfmBOopF3Lr4amXaxz77MZrhQ_yaE1mFOC1ltAaknSg0wQjnw1xjuOptGSI","note":""},
-    {"id":"s37","room":"Balkong","name":"SOLARVET LED ljusslinga 24 ljus (solcell)","priority":2,"qty":1,"price":"249,00 SEK","tags":["Belysning","IKEA"],"url":"https://www.ikea.com/se/sv/p/solarvet-led-ljusslinga-med-24-ljus-utomhus-solcellsdriven-boll-vit-80573896/","note":""},
-    {"id":"s38","room":"Balkong","name":"SMYCKA Konstgjord girlang ros/vit 1,5 m","priority":2,"qty":2,"price":"40,00 SEK","tags":["Inredning","IKEA"],"url":"https://www.ikea.com/se/sv/p/smycka-konstgjord-girlang-inom-utomhus-ros-vit-00493422/","note":""},
-    {"id":"s39","room":"Balkong","name":"RUNNEN Trall, brunlaserad 0,81 m²","priority":2,"qty":2,"price":"199,00 SEK","tags":["Ute","IKEA"],"url":"https://www.ikea.com/se/sv/p/runnen-trall-utomhus-brunlaserad-90234226/#content","note":""},
-    {"id":"s40","room":"Balkong","name":"TÄRNÖ Bord + 2 stolar + kuddar","priority":2,"qty":1,"price":"749,00 SEK","tags":["Möbler","IKEA"],"url":"https://www.ikea.com/se/sv/p/taernoe-bord-2-stolar-utomhus-svart-ljusbrunlaserad-faellbart-faellbart-kuddarna-ljust-grabeige-s29575342/","note":""},
-    {"id":"s41","room":"Badrum","name":"OLOV Ben, justerbart - svart","priority":2,"qty":4,"price":"100,00 SEK","tags":["Möbler","IKEA"],"url":"https://www.ikea.com/se/sv/p/olov-ben-justerbart-svart-30264301/","note":""},
-    {"id":"s42","room":"Badrum","name":"TOLKEN Bänkskiva - svart marmormönstrad 82×49 cm","priority":2,"qty":1,"price":"650,00 SEK","tags":["Möbler","IKEA"],"url":"https://www.ikea.com/se/sv/p/tolken-baenkskiva-svart-marmormoenstrad-folierad-skiva-30506197/","note":""},
-    {"id":"s43","room":"Bil","name":"Kenwood DPX-7300DAB bilstereo (Bluetooth/DAB)","priority":4,"qty":1,"price":"2 690,00 SEK","tags":["Jaguar","Ljud"],"url":"https://www.brl.se/sv/artiklar/kenwood-dpx-7300dab-bilstereo-med-bluetooth-cd-spelare-dab.html","note":""},
-    {"id":"s44","room":"Bil","name":"Auto-Connect demonteringsverktyg","priority":4,"qty":1,"price":"298,00 SEK","tags":["Jaguar","Verktyg"],"url":"https://www.brl.se/sv/artiklar/auto-connect-master-installer-kit.html","note":""},
-    {"id":"s45","room":"Bil","name":"Axxess Metra ASWC-1 Steering Wheel Control","priority":4,"qty":1,"price":"$67.99","tags":["Jaguar","Adapter"],"url":"https://www.amazon.com/gp/product/B00B4PJC9K/ref=ewc_pr_img_1?smid=ATVPDKIKX0DER&th=1","note":""},
-    {"id":"s46","room":"Bil","name":"Metra 40-EU10 Antenna Adapter Cable","priority":4,"qty":1,"price":"$10.66","tags":["Jaguar","Adapter"],"url":"https://www.amazon.com/gp/product/B000329HEK/ref=ewc_pr_img_2?smid=ATVPDKIKX0DER&psc=1","note":""},
-    {"id":"s47","room":"Bil","name":"Metra 99-9501G Dash Kit 2002–2007 Jaguar","priority":4,"qty":1,"price":"$16.99","tags":["Jaguar","Dashkit"],"url":"https://www.amazon.com/gp/product/B003D3NEP4/ref=ewc_pr_img_2?smid=ATVPDKIKX0DER&th=1","note":""},
-    {"id":"s48","room":"Bil","name":"Metra 99-9501B Dash Kit 2001–2008 S-Type (Svart)","priority":4,"qty":1,"price":"$16.99","tags":["Jaguar","Dashkit"],"url":"https://www.amazon.com/Metra-99-9501B-Installation-2001-2008-Vehicles/dp/B003D3NEPE/ref=as_li_ss_tl?keywords=99-9501b&qid=1582674780&sr=8-1&linkCode=sl1&tag=jpsaudio08-20&linkId=4f6015abd0ff71cf86d9bda39d39f45a&language=en_US&th=1","note":""},
-    {"id":"s49","room":"Bil","name":"Reservdelar Jaguar S-Type X200 2.5 V6","priority":2,"qty":1,"price":"","tags":["Jaguar","Reservdelar"],"url":"https://www.eurobildelar.se/originaldelar/jaguar/s-type/s-type-ccx/16696-2-5-v6","note":"200 hk, 2497 cc bensin (04.2002–10.2007)"},
-    {"id":"s50","room":"Plagg","name":"Coquette Sheer Vintage Bullet Bra","priority":5,"qty":1,"price":"€62,99","tags":["Latex","Framtid"],"url":"https://www.secretsinlace.com/coquette-sheer-bullet-bra-9947.html","note":"Secrets In Lace"},
-    {"id":"s51","room":"Plagg","name":"Astounding Surrounding (kjol)","priority":5,"qty":1,"price":"$120","tags":["Latex","Framtid"],"url":"https://www.latexcatfish.com/woman/skirts?product_id=1212","note":"Latex Catfish"},
-    {"id":"s52","room":"Plagg","name":"Nightclub Star (topp)","priority":5,"qty":1,"price":"$69","tags":["Latex","Framtid"],"url":"https://www.latexcatfish.com/woman/woman-tops?product_id=4960","note":"Färg: white, red"},
-    {"id":"s53","room":"Plagg","name":"Tight n'Right","priority":5,"qty":1,"price":"$105","tags":["Latex","Framtid"],"url":"https://www.latexcatfish.com/woman?product_id=496","note":"Latex Catfish"},
-    {"id":"s54","room":"Plagg","name":"Female Jester","priority":5,"qty":1,"price":"$195","tags":["Latex","Framtid"],"url":"https://www.latexcatfish.com/woman?product_id=592","note":"Hitta utan hatt"},
-    {"id":"s55","room":"Plagg","name":"Sirenia Seduction","priority":5,"qty":1,"price":"$138","tags":["Latex","Framtid"],"url":"https://www.latexcatfish.com/woman?product_id=783","note":"Latex Catfish"},
-    {"id":"s56","room":"Plagg","name":"Pink Latex Thigh-High Stockings (glossy)","priority":5,"qty":1,"price":"720,00 SEK","tags":["Latex","Framtid"],"url":"https://www.minimallatex.com/products/pink-latex-thighhigh-stockings-with-glossy-finish","note":"Minimal Latex"},
-    {"id":"s57","room":"Plagg","name":"Olivia Two-Color Latex Ankle-Length Leggings","priority":5,"qty":1,"price":"1 366,00 SEK","tags":["Latex","Framtid"],"url":"https://www.minimallatex.com/products/olivia-two-color-latex-ankle-length-leggings","note":"Minimal Latex"},
-    {"id":"s58","room":"Plagg","name":"Black Opera Gloves","priority":5,"qty":1,"price":"£59.95","tags":["Latex","Framtid"],"url":"https://libidex.com/opera-gloves.html","note":"Libidex"},
-    {"id":"s59","room":"Plagg","name":"Hayden Crop Top","priority":5,"qty":1,"price":"£104.96","tags":["Latex","Framtid"],"url":"https://libidex.com/hayden-crop-top.html","note":"Libidex"},
-    {"id":"s60","room":"Plagg","name":"Diamond Leotard","priority":5,"qty":1,"price":"£187.46","tags":["Latex","Framtid"],"url":"https://libidex.com/diamond-leotard.html","note":"Libidex"},
-    {"id":"s61","room":"Plagg","name":"Tequila Evening Gown","priority":5,"qty":1,"price":"£217.46","tags":["Latex","Framtid"],"url":"https://libidex.com/tequila-evening-gown.html","note":"Libidex"},
-    {"id":"s62","room":"Plagg","name":"Lucretia Gown","priority":5,"qty":1,"price":"£217.46","tags":["Latex","Framtid"],"url":"https://libidex.com/lucretia-gown.html","note":"Libidex"},
-    {"id":"s63","room":"Plagg","name":"Princess Top","priority":5,"qty":1,"price":"£131.21","tags":["Latex","Framtid"],"url":"https://libidex.com/princess-top.html","note":"Libidex"}
+    {
+      "id": "m01",
+      "room": "Kök",
+      "name": "Osram Halostar Starlite 10W G4 12V (4000 h)",
+      "priority": 1,
+      "qty": 4,
+      "price": "fr. ~26 kr/st",
+      "tags": [
+        "Underhåll",
+        "Belysning",
+        "#17"
+      ],
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOWu0q8WuWq5TUZ4ypTvKoCWueXE39qLpwWwRc2Y7oRNaGmQoZtQJKk0GoVjtfT_CHkiONI9d0WAriNnt3MDao0xGtGgQb6QjSVOCaVRGtfhWV_736714gN53FSgo0eCL9TEfuSk2n3qm47Q==",
+      "note": "Till #17 Loevschall SET70-D (4× max 10 W = 40 W). 4 000 h brinntid. Montera med papper (ej fingrar)."
+    },
+    {
+      "id": "m02",
+      "room": "Kök",
+      "name": "Samsung DA29-10105J Vattenfilterpatron",
+      "priority": 1,
+      "qty": 1,
+      "price": "fr. 280 kr",
+      "tags": [
+        "Underhåll",
+        "Reservdel",
+        "#10"
+      ],
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvNvO2RXnXjw2klq_ud5aUmUhqijs-rv2nlUUNlr5yUmnXp5hMPXnumOSu8WNVZ_tWaO3vay6ZWCXmNhPU_2wVUcSRetDH5sir2viDUBzGCOprOUAdJIMDCE7DotZdaS1eJ_Y=",
+      "note": "Till #10 Samsung RS67N8211S9 kyl/frys. Byts var 6:e mån."
+    },
+    {
+      "id": "m03",
+      "room": "Kök",
+      "name": "Glashällsskrapa (Clas Ohlson)",
+      "priority": 1,
+      "qty": 1,
+      "price": "",
+      "tags": [
+        "Underhåll",
+        "Rengöring",
+        "#09"
+      ],
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErgfBleiWxasuR7vrVz6yLnpSgmHNrAiUGjgOXTXhVBtPEGn9DmscCX4l2tSrNRAS1S_5Eg8nOFn6u-EwDpt6fiMqDwXihRFU2TPkwVBT0iZp0qycKCuaGgdP0j0EEHOZQvYaSKEEg=",
+      "note": "Till #09 Electrolux glaskeramikhäll – ta bort vit beläggning (kall häll!)."
+    },
+    {
+      "id": "m04",
+      "room": "Kök",
+      "name": "Electrolux Vitro Care Hällrengöring M3HCC301 (300 ml)",
+      "priority": 1,
+      "qty": 1,
+      "price": "fr. 99 kr",
+      "tags": [
+        "Underhåll",
+        "Rengöring",
+        "#09"
+      ],
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMx_4kdkH3vqSSWIepV3bmPXe8zgEhsenl62jLbAjTizKdpaKSjPUoQNcNWA7Er6Ld5VgsCQJvo4vvCUuQbkavUNBsIhEUi2rT4m_mrWCdyTXBNo9jq_Uz3x2k5t8s-vbF8Y=",
+      "note": "Till #09 Electrolux-häll – polerar & skyddar glaset."
+    },
+    {
+      "id": "m05",
+      "room": "El",
+      "name": "Diazed DII Reservproppar (6A, 10A, 16A 5-pack)",
+      "priority": 2,
+      "qty": 3,
+      "price": "ca 29 kr/pk",
+      "tags": [
+        "Underhåll",
+        "Säkerhet",
+        "#23"
+      ],
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKbN4AYFJEJLVUlIop-_3fGIAscdx3mU-MS1GPz2woeD3goQFSdCmRf9bTwh9d6avx19uXfwTJdRKQZBbvIba6RkkEBiUl9zUButu8FqwF5nToNonnJsQSdGXYff5w9ZOahog5ZfY3vmY8EFN7jLKtQn7s1HJkhUt9eTNCi4_eizQ12w==",
+      "note": "Till #23 Diazed proppskåp B4 (köp 6A grön, 10A röd, 16A grå – byt EJ passdelar själv).",
+      "image": "./images/m05.jpg"
+    },
+    {
+      "id": "m06",
+      "room": "Djur",
+      "name": "Hamron Avmineraliserat vatten 5 L (Jula)",
+      "priority": 3,
+      "qty": 1,
+      "price": "39,90 kr",
+      "tags": [
+        "Underhåll",
+        "Förbrukning",
+        "#36",
+        "#39"
+      ],
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkU-oDeAQub7TWwwNUmAm6F5oS6IXacuFVg8i35ozejLNFoXlIkMhQEw2T_ZlT8JFKYWIDDeOAS4xXC9wmSucAPS3al3NAqRwXqQT1EzU4gtwCehKhze-MA9E_b7hfFedgMI2lZFh9d63wjn5LCiBmrT9xqAQrGM-z0YuTmmxdNDhByIG6QYUVw9g33WNij_qEXBmD7iSjLbPz80iTTTSdXg-r1vzqePTKptQ=",
+      "note": "Till #36 fogger & #39 ångstrykjärn.",
+      "image": "./images/m06.jpg"
+    },
+    {
+      "id": "m07",
+      "room": "Djur",
+      "name": "Demineraliserat vatten 5 L (Biltema, alt.)",
+      "priority": 3,
+      "qty": 1,
+      "price": "",
+      "tags": [
+        "Underhåll",
+        "Förbrukning",
+        "#36",
+        "#39"
+      ],
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbU8gYTwcKEwASYCT7nXZEtktU3mNhsHxpJg9QtrBBGySwDE4s7e6MyYQNdfJgmdZ6L9EPYtCLYpmZctYjdpXNUTMJQ011FoUkerQGTYwCx60fyaa8syjR2Ca1VvWj9NaNyX691DjVxVIjDqCI1wW2PtkhHreXChFYd3fVFAhl9_SoE81YacN6X759wT-tys3wSCD8YVJtyKfAH6U=",
+      "note": "Alt. till Jula – #36 fogger & #39 ångstrykjärn.",
+      "image": "./images/m07.jpg"
+    },
+    {
+      "id": "m08",
+      "room": "Dator",
+      "name": "Plexgear CC1000 Luftdammare (uppladdningsbar)",
+      "priority": 3,
+      "qty": 1,
+      "price": "499,90 kr",
+      "tags": [
+        "Underhåll",
+        "Rengöring",
+        "#32",
+        "#24"
+      ],
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF89kCUpD3xe5UiFnCwCrhYkXkwwbVriYUH6ZrCD9tvBn_EidkYQLJ5EjXEiQid4_dQRHOiQzYjDhSGUdLc6Zcfe3YxyBjs_Dh1d3QvxZ8b4vHS5pyBH9SCweikt4W3tbIdvOjuVc1gtSaPkaFuGCzivcW1f_rchWFqgpIT5hWdXhBGuzagvyYnoprri7Nk-AKPZng6uizDlxgSFB6gVmkhleAVys44",
+      "note": "Till #32 PC/AIO, #24 PS5, #21 PS3, #25 Switch & #34 KBD.",
+      "image": "./images/m08.jpg"
+    },
+    {
+      "id": "m09",
+      "room": "Plagg",
+      "name": "Vivishine Latex Shine & Care 150 ml",
+      "priority": 5,
+      "qty": 1,
+      "price": "",
+      "tags": [
+        "Latex",
+        "Underhåll",
+        "Framtid"
+      ],
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyz82r4QtxHIGCMnYZd7eCQ75oL0XHJu4qkWZKFgeoHm3T9j7k_CYx7Y3L6iBrSXFOVw0H4_b9PrrbOcH4epuyMaAtUmRJPWoLE-k2WWupH96Q9Pj5KH_MtRbe3V8KNPxuqHYK-fFrsl4bnMmrtr0av6C5sYlEETdDw==",
+      "note": "Till L01 Latexplagg. Använd även plast-/trägalgar & mörka påsar."
+    },
+    {
+      "id": "s01",
+      "room": "Djur",
+      "name": "Auggie Nameplate",
+      "priority": 2,
+      "qty": 1,
+      "price": "99,80 SEK",
+      "tags": [
+        "Terrarium",
+        "Namnskylt"
+      ],
+      "url": "https://www.etsy.com/se-en/listing/1881429713/personalized-chinese-cave-gecko-species?ref=user_profile&variation0=5166594166&variation1=5166594162",
+      "note": ""
+    },
+    {
+      "id": "s02",
+      "room": "Djur",
+      "name": "Tim Nameplate (Leopard Gecko)",
+      "priority": 2,
+      "qty": 1,
+      "price": "99,80 SEK",
+      "tags": [
+        "Terrarium",
+        "Namnskylt"
+      ],
+      "url": "https://www.etsy.com/se-en/listing/1859253838/personalized-leopard-gecko-species-label?ref=user_profile&variation0=5126485790&variation1=5236370931",
+      "note": ""
+    },
+    {
+      "id": "s03",
+      "room": "Djur",
+      "name": "Crested Gecko Species Label",
+      "priority": 2,
+      "qty": 1,
+      "price": "99,80 SEK",
+      "tags": [
+        "Terrarium",
+        "Namnskylt"
+      ],
+      "url": "https://www.etsy.com/se-en/listing/1873448081/personalized-crested-gecko-species-label?ref=user_profile&variation0=5257198420&variation1=5101137095",
+      "note": "Tim Nameplate"
+    },
+    {
+      "id": "s04",
+      "room": "Sovrum",
+      "name": "HUGAD Gardinstång - vit 120–210 cm",
+      "priority": 3,
+      "qty": 3,
+      "price": "75,00 SEK",
+      "tags": [
+        "Inredning",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/hugad-gardinstang-vit-10217141/",
+      "note": "",
+      "image": "./images/s04.jpg"
+    },
+    {
+      "id": "s05",
+      "room": "Sovrum",
+      "name": "BETYDLIG Vägg-/takfäste - vit",
+      "priority": 3,
+      "qty": 3,
+      "price": "20,00 SEK",
+      "tags": [
+        "Inredning",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/betydlig-vaegg-takfaeste-vit-30219889/",
+      "note": "",
+      "image": "./images/s05.jpg"
+    },
+    {
+      "id": "s06",
+      "room": "Sovrum",
+      "name": "RAFFIG Ändknoppar, 1 par - vit",
+      "priority": 3,
+      "qty": 3,
+      "price": "20,00 SEK",
+      "tags": [
+        "Inredning",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/raffig-aendknoppar-1-par-vit-50217182/",
+      "note": ""
+    },
+    {
+      "id": "s07",
+      "room": "Sovrum",
+      "name": "Matta Sovrum (Avant ryamatta)",
+      "priority": 2,
+      "qty": 1,
+      "price": "1 795,00 SEK",
+      "tags": [
+        "Inredning",
+        "Mio"
+      ],
+      "url": "https://www.mio.se/p/avant-ryamatta/442395?id=M2171809",
+      "note": "",
+      "image": "./images/s07.jpg"
+    },
+    {
+      "id": "s08",
+      "room": "Sovrum",
+      "name": "Pax Garderob",
+      "priority": 2,
+      "qty": 1,
+      "price": "10 679 SEK",
+      "tags": [
+        "Förvaring",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/addon-app/storageone/pax/web/latest/se/sv/?storeId=106&vpcSource=clipboard#/vpc/VTMGVF",
+      "note": "Sparad Pax-konfiguration"
+    },
+    {
+      "id": "s09",
+      "room": "Kontor",
+      "name": "E-handelslåda 310×230×160 mm",
+      "priority": 4,
+      "qty": 1,
+      "price": "21 kr",
+      "tags": [
+        "Frakt",
+        "Förpackning"
+      ],
+      "url": "https://www.officedepot.se/produkter/packa-skicka/wellpapp-lador-kartonger/lador-kartonger/e-handelslada-310x230x160-mm-8564085",
+      "note": "Löpande behov",
+      "image": "./images/s09.jpg"
+    },
+    {
+      "id": "s10",
+      "room": "Kontor",
+      "name": "E-handelslåda 213×153×109 mm",
+      "priority": 4,
+      "qty": 10,
+      "price": "13,99 kr",
+      "tags": [
+        "Frakt",
+        "Förpackning"
+      ],
+      "url": "https://www.officedepot.se/produkter/packa-skicka/wellpapp-lador-kartonger/lador-kartonger/e-handelslada-213x153x109-mm-8564087",
+      "note": "",
+      "image": "./images/s10.jpg"
+    },
+    {
+      "id": "s11",
+      "room": "Kontor",
+      "name": "Wellpapprulle 10 cm × 75 m",
+      "priority": 4,
+      "qty": 1,
+      "price": "98,75 kr/st",
+      "tags": [
+        "Frakt",
+        "Förpackning"
+      ],
+      "url": "https://www.officedepot.se/produkter/packa-skicka/omslag-stotdampning/stotdampning/wellpapprulle-10-cm-x-75-meter-2580490",
+      "note": "",
+      "image": "./images/s11.jpg"
+    },
+    {
+      "id": "s12",
+      "room": "Kontor",
+      "name": "Lilla Gummibandspaketet 6 st | Gymgrossisten",
+      "priority": 3,
+      "qty": 1,
+      "price": "890 kr",
+      "tags": [
+        "Träning"
+      ],
+      "url": "https://www.gymgrossisten.com/lilla-gummibandspaketet-6st/SETSTAR2.html",
+      "note": ""
+    },
+    {
+      "id": "s13",
+      "room": "Kontor",
+      "name": "3D PU Stone väggpanel Black 60×120×5 cm",
+      "priority": 2,
+      "qty": 2,
+      "price": "249,00 SEK",
+      "tags": [
+        "Inredning",
+        "Vägg"
+      ],
+      "url": "https://garoff-decor.com/kategorie/3372-3d-pu-stone-vaggpanel-black-60x120x5cm.html",
+      "note": "",
+      "image": "./images/s13.jpg"
+    },
+    {
+      "id": "s14",
+      "room": "Kontor",
+      "name": "Monteringslim för paneler 300 ml",
+      "priority": 2,
+      "qty": 2,
+      "price": "79,00 SEK",
+      "tags": [
+        "Inredning",
+        "Lim"
+      ],
+      "url": "https://garoff-decor.com/monteringslim/2628-monteringslim-foer-paneler-300ml.html",
+      "note": "",
+      "image": "./images/s14.jpg"
+    },
+    {
+      "id": "s15",
+      "room": "Kontor",
+      "name": "Light Kit – LEGO Barad-dûr 10333",
+      "priority": 2,
+      "qty": 1,
+      "price": "£46.00",
+      "tags": [
+        "LEGO",
+        "Belysning"
+      ],
+      "url": "https://gameofbricks.eu/products/lego-the-lord-of-the-rings-barad-dur-10333-light-kit?srsltid=AfmBOoqubtDm_Lz0BbmiPlPGn5vrcfajONKaNjG2IMvNVc_X-Gk2x_IJ",
+      "note": "",
+      "image": "./images/s15.jpg"
+    },
+    {
+      "id": "s16",
+      "room": "Kontor",
+      "name": "One Piece Box Set 2: Skypiea & Water Seven",
+      "priority": 2,
+      "qty": 1,
+      "price": "2 195 SEK",
+      "tags": [
+        "Manga",
+        "Samling"
+      ],
+      "url": "https://www.adlibris.com/sv/bok/one-piece-box-set-2-skypiea-and-water-seven-9781421576060",
+      "note": ""
+    },
+    {
+      "id": "s17",
+      "room": "Kontor",
+      "name": "One Piece Box Set 3: Thriller Bark to New World",
+      "priority": 2,
+      "qty": 1,
+      "price": "2 254 SEK",
+      "tags": [
+        "Manga",
+        "Samling"
+      ],
+      "url": "https://www.adlibris.com/sv/bok/one-piece-box-set-3-thriller-bark-to-new-world-9781421590523",
+      "note": ""
+    },
+    {
+      "id": "s18",
+      "room": "Kontor",
+      "name": "One Piece Box Set 4: Dressrosa to Reverie",
+      "priority": 2,
+      "qty": 1,
+      "price": "2 092 SEK",
+      "tags": [
+        "Manga",
+        "Samling"
+      ],
+      "url": "https://www.adlibris.com/sv/bok/one-piece-box-set-4-dressrosa-to-reverie-9781974725960",
+      "note": ""
+    },
+    {
+      "id": "s19",
+      "room": "Hall",
+      "name": "Vädringsbeslag 1224-2 inåtgående vit",
+      "priority": 1,
+      "qty": 6,
+      "price": "45,00 SEK",
+      "tags": [
+        "Beslag",
+        "Fönster"
+      ],
+      "url": "https://www.hornbach.se/p/vadringsbeslag-1224-2-inatgaende-vit/5182893/",
+      "note": "Akut från CSV (prio 0)"
+    },
+    {
+      "id": "s20",
+      "room": "Städ",
+      "name": "H2O mop HD 5-i-1 Ångmopp",
+      "priority": 2,
+      "qty": 1,
+      "price": "1 799,00 SEK",
+      "tags": [
+        "Städ",
+        "Maskin"
+      ],
+      "url": "https://www.clasohlson.com/se/H2O-mop-HD-5-i-1,-angmopp/p/44-5791",
+      "note": "Lägg till i Prylar + underhåll när du köper den!"
+    },
+    {
+      "id": "s21",
+      "room": "Städ",
+      "name": "SKÅDIS Förvaringstavla, kombination - svart 36×56 cm",
+      "priority": 2,
+      "qty": 1,
+      "price": "239,00 SEK",
+      "tags": [
+        "Förvaring",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/skadis-foervaringstavla-kombination-svart-s49607714/",
+      "note": "",
+      "image": "./images/s21.jpg"
+    },
+    {
+      "id": "s22",
+      "room": "Verkstad",
+      "name": "Teleskopstativ för laserinstrument",
+      "priority": 4,
+      "qty": 1,
+      "price": "499,00 SEK",
+      "tags": [
+        "Verktyg",
+        "Jula"
+      ],
+      "url": "https://www.jula.se/catalog/verktyg-och-maskiner/matinstrument/laserinstrument/tillbehor-till-laserinstrument/teleskopstativ-for-laserinstrument-029833/",
+      "note": "",
+      "image": "./images/s22.jpg"
+    },
+    {
+      "id": "s23",
+      "room": "Kök",
+      "name": "Halogen G4 12V 8W (10W) 2-pack",
+      "priority": 4,
+      "qty": 2,
+      "price": "39,00 SEK",
+      "tags": [
+        "Belysning",
+        "#17",
+        "Budget"
+      ],
+      "url": "https://www.lampbutiken.se/halogen-g4-12v-8w-10w-2-pack/product_details.php/products_id/17280",
+      "note": "Billigare alt. till #17 Loevschall SET70-D (2000 h). Se m01 för 4000 h Osram!"
+    },
+    {
+      "id": "s24",
+      "room": "Kök",
+      "name": "HÅLLBAR Utdragbar ram för avfallssortering",
+      "priority": 3,
+      "qty": 2,
+      "price": "241,00 SEK",
+      "tags": [
+        "Förvaring",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/hallbar-utdragbar-ram-foer-avfallssortering-ljusgra-20422853/",
+      "note": "",
+      "image": "./images/s24.jpg"
+    },
+    {
+      "id": "s25",
+      "room": "Kök",
+      "name": "HÅLLBAR Behållare med lock - ljusgrå 10 l",
+      "priority": 3,
+      "qty": 1,
+      "price": "79,00 SEK",
+      "tags": [
+        "Förvaring",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/hallbar-behallare-med-lock-ljusgra-80398058/",
+      "note": "",
+      "image": "./images/s25.jpg"
+    },
+    {
+      "id": "s26",
+      "room": "Kök",
+      "name": "HÅLLBAR Behållare m lock f organiskt avfall 10 l",
+      "priority": 3,
+      "qty": 1,
+      "price": "79,00 SEK",
+      "tags": [
+        "Förvaring",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/hallbar-behallare-m-lock-f-organiskt-avfall-ljusgra-80433882/",
+      "note": "",
+      "image": "./images/s26.jpg"
+    },
+    {
+      "id": "s27",
+      "room": "Kök",
+      "name": "Halogen GU4 MR11 12V 16W (20W)",
+      "priority": 1,
+      "qty": 2,
+      "price": "49,00 SEK",
+      "tags": [
+        "Underhåll",
+        "Belysning",
+        "#08"
+      ],
+      "url": "https://www.lampbutiken.se/halogen-gu4-mr11-12v-16w-20w-/product_details.php/products_id/16626",
+      "note": "Rätt lampa till #08 Tovenco TVC-FL01 (max 20 W) – fixar LED-flimret!"
+    },
+    {
+      "id": "s28",
+      "room": "Kök",
+      "name": "BESTICKINSATS TBX 472×319×52 M40 mörkgrå",
+      "priority": 2,
+      "qty": 3,
+      "price": "223,00 SEK",
+      "tags": [
+        "Förvaring",
+        "Lådor"
+      ],
+      "url": "https://www.theofils.se/bestickinsats-tbx-472x319x52-m40-morkgra/",
+      "note": "",
+      "image": "./images/s28.jpg"
+    },
+    {
+      "id": "s29",
+      "room": "Kök",
+      "name": "UPPDATERA Justerbar insats för låda - grå 40 cm",
+      "priority": 2,
+      "qty": 3,
+      "price": "79,00 SEK",
+      "tags": [
+        "Förvaring",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/uppdatera-justerbar-insats-foer-lada-gra-50544179/",
+      "note": "",
+      "image": "./images/s29.jpg"
+    },
+    {
+      "id": "s30",
+      "room": "Kök",
+      "name": "UPPDATERA Fack för kryddburkar - antracit 20×50 cm",
+      "priority": 2,
+      "qty": 1,
+      "price": "59,00 SEK",
+      "tags": [
+        "Förvaring",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/uppdatera-fack-foer-kryddburkar-antracit-30459978/",
+      "note": ""
+    },
+    {
+      "id": "s31",
+      "room": "Kök",
+      "name": "UPPDATERA Knivställ - antracit 20×50 cm",
+      "priority": 2,
+      "qty": 1,
+      "price": "79,00 SEK",
+      "tags": [
+        "Förvaring",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/uppdatera-knivstaell-antracit-80433207/",
+      "note": "",
+      "image": "./images/s31.jpg"
+    },
+    {
+      "id": "s32",
+      "room": "Airsoft",
+      "name": "Acetech VIK2 Handguard",
+      "priority": 2,
+      "qty": 1,
+      "price": "1 218,03 SEK",
+      "tags": [
+        "Airsoft",
+        "Vector"
+      ],
+      "url": "https://www.powair6.com/en/ris/17911-acetech-vik-2-handguard-for-krytac-kriss-vector.html",
+      "note": "",
+      "image": "./images/s32.jpg"
+    },
+    {
+      "id": "s33",
+      "room": "Airsoft",
+      "name": "Bifrost Tracer unit (Acetech Thor)",
+      "priority": 2,
+      "qty": 1,
+      "price": "2 321,14 SEK",
+      "tags": [
+        "Airsoft",
+        "Vector"
+      ],
+      "url": "https://www.powair6.com/en/supressors/17907-acetech-thor-bifrost-m-tracer-silencer-for-krytac-kriss-vector.html",
+      "note": "",
+      "image": "./images/s33.jpg"
+    },
+    {
+      "id": "s34",
+      "room": "Airsoft",
+      "name": "Sjö & Hav Mygg + Fästing Spray 75 ml",
+      "priority": 2,
+      "qty": 1,
+      "price": "113,00 SEK",
+      "tags": [
+        "Airsoft",
+        "Outdoor"
+      ],
+      "url": "https://www.hylte-lantman.com/sjo-hav-mygg-fasting-spray-75ml",
+      "note": "Löpande behov",
+      "image": "./images/s34.jpg"
+    },
+    {
+      "id": "s35",
+      "room": "Airsoft",
+      "name": "Balatro Blueprint Joker Holographic Credit Card",
+      "priority": 2,
+      "qty": 1,
+      "price": "$13.99",
+      "tags": [
+        "Kul",
+        "Merch"
+      ],
+      "url": "https://www.animetowncreations.com/products/holographic-credit-card-balatro-blueprint-joker-skin?variant=46216409383127",
+      "note": "",
+      "image": "./images/s35.jpg"
+    },
+    {
+      "id": "s36",
+      "room": "Balkong",
+      "name": "Bambuvägg på rulle, 170×200 cm",
+      "priority": 3,
+      "qty": 1,
+      "price": "399,00 SEK",
+      "tags": [
+        "Inredning",
+        "Ute"
+      ],
+      "url": "https://www.clasohlson.com/se/Bambuv%C3%A4gg-p%C3%A5-rulle,-170-x-200-cm/p/31-6194?srsltid=AfmBOopF3Lr4amXaxz77MZrhQ_yaE1mFOC1ltAaknSg0wQjnw1xjuOptGSI",
+      "note": ""
+    },
+    {
+      "id": "s37",
+      "room": "Balkong",
+      "name": "SOLARVET LED ljusslinga 24 ljus (solcell)",
+      "priority": 2,
+      "qty": 1,
+      "price": "249,00 SEK",
+      "tags": [
+        "Belysning",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/solarvet-led-ljusslinga-med-24-ljus-utomhus-solcellsdriven-boll-vit-80573896/",
+      "note": "",
+      "image": "./images/s37.jpg"
+    },
+    {
+      "id": "s38",
+      "room": "Balkong",
+      "name": "SMYCKA Konstgjord girlang ros/vit 1,5 m",
+      "priority": 2,
+      "qty": 2,
+      "price": "40,00 SEK",
+      "tags": [
+        "Inredning",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/smycka-konstgjord-girlang-inom-utomhus-ros-vit-00493422/",
+      "note": "",
+      "image": "./images/s38.jpg"
+    },
+    {
+      "id": "s39",
+      "room": "Balkong",
+      "name": "RUNNEN Trall, brunlaserad 0,81 m²",
+      "priority": 2,
+      "qty": 2,
+      "price": "199,00 SEK",
+      "tags": [
+        "Ute",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/runnen-trall-utomhus-brunlaserad-90234226/#content",
+      "note": "",
+      "image": "./images/s39.jpg"
+    },
+    {
+      "id": "s40",
+      "room": "Balkong",
+      "name": "TÄRNÖ Bord + 2 stolar + kuddar",
+      "priority": 2,
+      "qty": 1,
+      "price": "749,00 SEK",
+      "tags": [
+        "Möbler",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/taernoe-bord-2-stolar-utomhus-svart-ljusbrunlaserad-faellbart-faellbart-kuddarna-ljust-grabeige-s29575342/",
+      "note": "",
+      "image": "./images/s40.jpg"
+    },
+    {
+      "id": "s41",
+      "room": "Badrum",
+      "name": "OLOV Ben, justerbart - svart",
+      "priority": 2,
+      "qty": 4,
+      "price": "100,00 SEK",
+      "tags": [
+        "Möbler",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/olov-ben-justerbart-svart-30264301/",
+      "note": "",
+      "image": "./images/s41.jpg"
+    },
+    {
+      "id": "s42",
+      "room": "Badrum",
+      "name": "TOLKEN Bänkskiva - svart marmormönstrad 82×49 cm",
+      "priority": 2,
+      "qty": 1,
+      "price": "650,00 SEK",
+      "tags": [
+        "Möbler",
+        "IKEA"
+      ],
+      "url": "https://www.ikea.com/se/sv/p/tolken-baenkskiva-svart-marmormoenstrad-folierad-skiva-30506197/",
+      "note": "",
+      "image": "./images/s42.jpg"
+    },
+    {
+      "id": "s43",
+      "room": "Bil",
+      "name": "Kenwood DPX-7300DAB bilstereo (Bluetooth/DAB)",
+      "priority": 4,
+      "qty": 1,
+      "price": "2 690,00 SEK",
+      "tags": [
+        "Jaguar",
+        "Ljud"
+      ],
+      "url": "https://www.brl.se/sv/artiklar/kenwood-dpx-7300dab-bilstereo-med-bluetooth-cd-spelare-dab.html",
+      "note": "",
+      "image": "./images/s43.jpg"
+    },
+    {
+      "id": "s44",
+      "room": "Bil",
+      "name": "Auto-Connect demonteringsverktyg",
+      "priority": 4,
+      "qty": 1,
+      "price": "298,00 SEK",
+      "tags": [
+        "Jaguar",
+        "Verktyg"
+      ],
+      "url": "https://www.brl.se/sv/artiklar/auto-connect-master-installer-kit.html",
+      "note": "",
+      "image": "./images/s44.jpg"
+    },
+    {
+      "id": "s45",
+      "room": "Bil",
+      "name": "Axxess Metra ASWC-1 Steering Wheel Control",
+      "priority": 4,
+      "qty": 1,
+      "price": "$67.99",
+      "tags": [
+        "Jaguar",
+        "Adapter"
+      ],
+      "url": "https://www.amazon.com/gp/product/B00B4PJC9K/ref=ewc_pr_img_1?smid=ATVPDKIKX0DER&th=1",
+      "note": ""
+    },
+    {
+      "id": "s46",
+      "room": "Bil",
+      "name": "Metra 40-EU10 Antenna Adapter Cable",
+      "priority": 4,
+      "qty": 1,
+      "price": "$10.66",
+      "tags": [
+        "Jaguar",
+        "Adapter"
+      ],
+      "url": "https://www.amazon.com/gp/product/B000329HEK/ref=ewc_pr_img_2?smid=ATVPDKIKX0DER&psc=1",
+      "note": ""
+    },
+    {
+      "id": "s47",
+      "room": "Bil",
+      "name": "Metra 99-9501G Dash Kit 2002–2007 Jaguar",
+      "priority": 4,
+      "qty": 1,
+      "price": "$16.99",
+      "tags": [
+        "Jaguar",
+        "Dashkit"
+      ],
+      "url": "https://www.amazon.com/gp/product/B003D3NEP4/ref=ewc_pr_img_2?smid=ATVPDKIKX0DER&th=1",
+      "note": ""
+    },
+    {
+      "id": "s48",
+      "room": "Bil",
+      "name": "Metra 99-9501B Dash Kit 2001–2008 S-Type (Svart)",
+      "priority": 4,
+      "qty": 1,
+      "price": "$16.99",
+      "tags": [
+        "Jaguar",
+        "Dashkit"
+      ],
+      "url": "https://www.amazon.com/Metra-99-9501B-Installation-2001-2008-Vehicles/dp/B003D3NEPE/ref=as_li_ss_tl?keywords=99-9501b&qid=1582674780&sr=8-1&linkCode=sl1&tag=jpsaudio08-20&linkId=4f6015abd0ff71cf86d9bda39d39f45a&language=en_US&th=1",
+      "note": ""
+    },
+    {
+      "id": "s49",
+      "room": "Bil",
+      "name": "Reservdelar Jaguar S-Type X200 2.5 V6",
+      "priority": 2,
+      "qty": 1,
+      "price": "",
+      "tags": [
+        "Jaguar",
+        "Reservdelar"
+      ],
+      "url": "https://www.eurobildelar.se/originaldelar/jaguar/s-type/s-type-ccx/16696-2-5-v6",
+      "note": "200 hk, 2497 cc bensin (04.2002–10.2007)"
+    },
+    {
+      "id": "s50",
+      "room": "Plagg",
+      "name": "Coquette Sheer Vintage Bullet Bra",
+      "priority": 5,
+      "qty": 1,
+      "price": "€62,99",
+      "tags": [
+        "Latex",
+        "Framtid"
+      ],
+      "url": "https://www.secretsinlace.com/coquette-sheer-bullet-bra-9947.html",
+      "note": "Secrets In Lace",
+      "image": "./images/s50.jpg"
+    },
+    {
+      "id": "s51",
+      "room": "Plagg",
+      "name": "Astounding Surrounding (kjol)",
+      "priority": 5,
+      "qty": 1,
+      "price": "$120",
+      "tags": [
+        "Latex",
+        "Framtid"
+      ],
+      "url": "https://www.latexcatfish.com/woman/skirts?product_id=1212",
+      "note": "Latex Catfish"
+    },
+    {
+      "id": "s52",
+      "room": "Plagg",
+      "name": "Nightclub Star (topp)",
+      "priority": 5,
+      "qty": 1,
+      "price": "$69",
+      "tags": [
+        "Latex",
+        "Framtid"
+      ],
+      "url": "https://www.latexcatfish.com/woman/woman-tops?product_id=4960",
+      "note": "Färg: white, red"
+    },
+    {
+      "id": "s53",
+      "room": "Plagg",
+      "name": "Tight n'Right",
+      "priority": 5,
+      "qty": 1,
+      "price": "$105",
+      "tags": [
+        "Latex",
+        "Framtid"
+      ],
+      "url": "https://www.latexcatfish.com/woman?product_id=496",
+      "note": "Latex Catfish"
+    },
+    {
+      "id": "s54",
+      "room": "Plagg",
+      "name": "Female Jester",
+      "priority": 5,
+      "qty": 1,
+      "price": "$195",
+      "tags": [
+        "Latex",
+        "Framtid"
+      ],
+      "url": "https://www.latexcatfish.com/woman?product_id=592",
+      "note": "Hitta utan hatt"
+    },
+    {
+      "id": "s55",
+      "room": "Plagg",
+      "name": "Sirenia Seduction",
+      "priority": 5,
+      "qty": 1,
+      "price": "$138",
+      "tags": [
+        "Latex",
+        "Framtid"
+      ],
+      "url": "https://www.latexcatfish.com/woman?product_id=783",
+      "note": "Latex Catfish"
+    },
+    {
+      "id": "s56",
+      "room": "Plagg",
+      "name": "Pink Latex Thigh-High Stockings (glossy)",
+      "priority": 5,
+      "qty": 1,
+      "price": "720,00 SEK",
+      "tags": [
+        "Latex",
+        "Framtid"
+      ],
+      "url": "https://www.minimallatex.com/products/pink-latex-thighhigh-stockings-with-glossy-finish",
+      "note": "Minimal Latex",
+      "image": "./images/s56.jpg"
+    },
+    {
+      "id": "s57",
+      "room": "Plagg",
+      "name": "Olivia Two-Color Latex Ankle-Length Leggings",
+      "priority": 5,
+      "qty": 1,
+      "price": "1 366,00 SEK",
+      "tags": [
+        "Latex",
+        "Framtid"
+      ],
+      "url": "https://www.minimallatex.com/products/olivia-two-color-latex-ankle-length-leggings",
+      "note": "Minimal Latex",
+      "image": "./images/s57.jpg"
+    },
+    {
+      "id": "s58",
+      "room": "Plagg",
+      "name": "Black Opera Gloves",
+      "priority": 5,
+      "qty": 1,
+      "price": "£59.95",
+      "tags": [
+        "Latex",
+        "Framtid"
+      ],
+      "url": "https://libidex.com/opera-gloves.html",
+      "note": "Libidex"
+    },
+    {
+      "id": "s59",
+      "room": "Plagg",
+      "name": "Hayden Crop Top",
+      "priority": 5,
+      "qty": 1,
+      "price": "£104.96",
+      "tags": [
+        "Latex",
+        "Framtid"
+      ],
+      "url": "https://libidex.com/hayden-crop-top.html",
+      "note": "Libidex"
+    },
+    {
+      "id": "s60",
+      "room": "Plagg",
+      "name": "Diamond Leotard",
+      "priority": 5,
+      "qty": 1,
+      "price": "£187.46",
+      "tags": [
+        "Latex",
+        "Framtid"
+      ],
+      "url": "https://libidex.com/diamond-leotard.html",
+      "note": "Libidex"
+    },
+    {
+      "id": "s61",
+      "room": "Plagg",
+      "name": "Tequila Evening Gown",
+      "priority": 5,
+      "qty": 1,
+      "price": "£217.46",
+      "tags": [
+        "Latex",
+        "Framtid"
+      ],
+      "url": "https://libidex.com/tequila-evening-gown.html",
+      "note": "Libidex"
+    },
+    {
+      "id": "s62",
+      "room": "Plagg",
+      "name": "Lucretia Gown",
+      "priority": 5,
+      "qty": 1,
+      "price": "£217.46",
+      "tags": [
+        "Latex",
+        "Framtid"
+      ],
+      "url": "https://libidex.com/lucretia-gown.html",
+      "note": "Libidex"
+    },
+    {
+      "id": "s63",
+      "room": "Plagg",
+      "name": "Princess Top",
+      "priority": 5,
+      "qty": 1,
+      "price": "£131.21",
+      "tags": [
+        "Latex",
+        "Framtid"
+      ],
+      "url": "https://libidex.com/princess-top.html",
+      "note": "Libidex"
+    }
   ]
 }
