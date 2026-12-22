@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hemkompendium-v2';
+const CACHE_NAME = 'hemkompendium-v3';
 const ASSETS = [
     './',
 './index.html',
