@@ -11,57 +11,67 @@
     :root {
       --bg:#0b1120; --card:#131c31; --card2:#1b2640; --border:#273452;
       --text:#f1f5f9; --muted:#94a3b8; --accent:#0ea5e9; --accent2:#38bdf8;
-      --ok:#10b981; --warn:#f59e0b; --bad:#ef4444; --radius:14px;
+      --ok:#10b981; --warn:#f59e0b; --bad:#ef4444; --purp:#a855f7; --radius:14px;
     }
     *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
     body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);padding-bottom:84px;min-height:100vh}
     header{position:sticky;top:0;z-index:20;background:rgba(11,17,32,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);padding:14px 16px 12px}
     .hdr-row{display:flex;justify-content:space-between;align-items:center;gap:10px}
-    h1{margin:0;font-size:1.18rem;font-weight:700;letter-spacing:-.01em}
-    .sub{font-size:.78rem;color:var(--muted);margin-top:2px}
+    h1{margin:0;font-size:1.16rem;font-weight:700;letter-spacing:-.01em}
+    .sub{font-size:.77rem;color:var(--muted);margin-top:2px}
     main{max-width:780px;margin:0 auto;padding:14px 14px 20px}
-    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
     .stat{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:10px 8px;text-align:center}
-    .stat b{display:block;font-size:1.25rem;line-height:1.1}
-    .stat span{font-size:.72rem;color:var(--muted)}
+    .stat b{display:block;font-size:1.22rem;line-height:1.1}
+    .stat span{font-size:.71rem;color:var(--muted)}
     .c-bad{color:var(--bad)} .c-warn{color:var(--warn)} .c-ok{color:var(--ok)}
-    .search{width:100%;padding:11px 13px;border-radius:11px;border:1px solid var(--border);background:var(--card);color:var(--text);font-size:.95rem;margin-bottom:10px}
-    .chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;margin-bottom:8px;scrollbar-width:none}
+    .search{width:100%;padding:11px 13px;border-radius:11px;border:1px solid var(--border);background:var(--card);color:var(--text);font-size:.95rem;margin-bottom:8px}
+    .chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin-bottom:6px;scrollbar-width:none}
     .chips::-webkit-scrollbar{display:none}
-    .chip{flex:0 0 auto;border:1px solid var(--border);background:var(--card);color:var(--muted);padding:7px 12px;border-radius:999px;font-size:.82rem;cursor:pointer}
+    .chip{flex:0 0 auto;border:1px solid var(--border);background:var(--card);color:var(--muted);padding:6px 11px;border-radius:999px;font-size:.8rem;cursor:pointer}
     .chip.active{background:var(--accent);border-color:var(--accent);color:#04121f;font-weight:700}
     .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:12px 13px;margin-bottom:9px}
-    .task-row{display:flex;align-items:flex-start;gap:11px}
-    .chk{flex:0 0 28px;height:28px;border-radius:50%;border:2px solid var(--border);background:transparent;color:transparent;font-size:15px;display:flex;align-items:center;justify-content:center;cursor:pointer;margin-top:2px;transition:.15s}
+    .card.bought{opacity:.55}
+    .card.bought .t-title{text-decoration:line-through}
+    .task-row{display:flex;align-items:flex-start;gap:10px}
+    .chk{flex:0 0 28px;height:28px;border-radius:50%;border:2px solid var(--border);background:transparent;color:transparent;font-size:14px;display:flex;align-items:center;justify-content:center;cursor:pointer;margin-top:2px;transition:.15s}
     .chk:hover{border-color:var(--ok)}
     .chk.done{background:var(--ok);border-color:var(--ok);color:#052e16}
     .t-body{flex:1;min-width:0}
-    .t-title{font-weight:600;font-size:.95rem;line-height:1.3}
-    .t-meta{font-size:.77rem;color:var(--muted);margin-top:4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-    .badge{padding:2px 7px;border-radius:6px;font-size:.71rem;font-weight:600;background:var(--card2);color:var(--muted)}
-    .b-bad{background:rgba(239,68,68,.18);color:#fca5a5}
-    .b-warn{background:rgba(245,158,11,.18);color:#fcd34d}
+    .t-title{font-weight:600;font-size:.94rem;line-height:1.3;word-break:break-word}
+    .t-meta{font-size:.75rem;color:var(--muted);margin-top:5px;display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+    .badge{padding:2px 7px;border-radius:6px;font-size:.7rem;font-weight:600;background:var(--card2);color:var(--muted)}
+    .b-bad,.p-1{background:rgba(239,68,68,.2);color:#fca5a5}
+    .b-ora,.p-2{background:rgba(249,115,22,.2);color:#fdba74}
+    .b-warn,.p-3{background:rgba(245,158,11,.18);color:#fcd34d}
+    .b-blu,.p-4{background:rgba(56,189,248,.18);color:#7dd3fc}
+    .b-purp,.p-5{background:rgba(168,85,247,.2);color:#d8b4fe}
     .b-ok{background:rgba(16,185,129,.16);color:#6ee7b7}
-    .b-tag{background:rgba(56,189,248,.14);color:#7dd3fc}
-    .t-note{font-size:.8rem;color:#cbd5e1;margin-top:6px;line-height:1.4}
-    .icon-btn{background:transparent;border:none;color:var(--muted);cursor:pointer;font-size:1rem;padding:4px 6px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--border);background:var(--card2);color:var(--text);padding:10px 14px;border-radius:10px;font-size:.88rem;font-weight:600;cursor:pointer;width:100%}
+    .b-tag{background:rgba(148,163,184,.14);color:#e2e8f0}
+    .t-note{font-size:.79rem;color:#cbd5e1;margin-top:6px;line-height:1.4}
+    .shop-actions{display:flex;gap:4px;flex-direction:column;align-items:center}
+    .icon-btn{background:transparent;border:none;color:var(--muted);cursor:pointer;font-size:.96rem;padding:4px 6px}
+    .link-btn{display:inline-flex;align-items:center;gap:4px;margin-top:7px;padding:5px 10px;border-radius:8px;background:rgba(14,165,233,.14);border:1px solid rgba(14,165,233,.35);color:var(--accent2);text-decoration:none;font-size:.77rem;font-weight:600}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--border);background:var(--card2);color:var(--text);padding:10px 14px;border-radius:10px;font-size:.87rem;font-weight:600;cursor:pointer;width:100%}
     .btn-primary{background:var(--accent);border-color:var(--accent);color:#04121f}
     .btn-danger{background:rgba(239,68,68,.14);border-color:rgba(239,68,68,.35);color:#fca5a5}
     .btn-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
-    label{display:block;font-size:.78rem;color:var(--muted);margin:10px 0 4px}
-    input,select,textarea{width:100%;padding:10px 11px;border-radius:9px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:.92rem;font-family:inherit}
+    .shop-top{display:flex;gap:8px;margin-bottom:8px}
+    .shop-top .btn{width:auto;flex:0 0 auto;padding:9px 13px;font-size:.82rem}
+    label{display:block;font-size:.77rem;color:var(--muted);margin:9px 0 3px}
+    input,select,textarea{width:100%;padding:9px 11px;border-radius:9px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:.91rem;font-family:inherit}
     textarea{min-height:92px;resize:vertical}
-    .section-title{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:16px 0 8px}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .section-title{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:14px 0 7px}
     .item-hdr{display:flex;justify-content:space-between;align-items:center;gap:8px}
-    .item-id{font-weight:800;color:var(--accent2);font-size:.85rem}
-    .nav{position:fixed;bottom:0;left:0;right:0;z-index:30;background:rgba(11,17,32,.96);backdrop-filter:blur(10px);border-top:1px solid var(--border);display:grid;grid-template-columns:repeat(4,1fr);padding:6px 4px max(8px,env(safe-area-inset-bottom))}
-    .nav button{background:transparent;border:none;color:var(--muted);padding:6px 2px;font-size:.7rem;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;border-radius:10px}
-    .nav button span.ico{font-size:1.25rem;line-height:1}
+    .item-id{font-weight:800;color:var(--accent2);font-size:.84rem}
+    .nav{position:fixed;bottom:0;left:0;right:0;z-index:30;background:rgba(11,17,32,.96);backdrop-filter:blur(10px);border-top:1px solid var(--border);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 2px max(8px,env(safe-area-inset-bottom))}
+    .nav button{background:transparent;border:none;color:var(--muted);padding:6px 1px;font-size:.66rem;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;border-radius:10px}
+    .nav button span.ico{font-size:1.18rem;line-height:1}
     .nav button.active{color:var(--accent2);font-weight:700}
-    .toast{position:fixed;top:14px;left:50%;transform:translateX(-50%);background:#0f172a;border:1px solid var(--accent);color:var(--text);padding:10px 16px;border-radius:999px;font-size:.85rem;font-weight:600;z-index:99;box-shadow:0 8px 28px rgba(0,0,0,.5);display:none}
+    .toast{position:fixed;top:14px;left:50%;transform:translateX(-50%);background:#0f172a;border:1px solid var(--accent);color:var(--text);padding:10px 16px;border-radius:999px;font-size:.84rem;font-weight:600;z-index:99;box-shadow:0 8px 28px rgba(0,0,0,.5);display:none}
     .hidden{display:none!important}
-    .guide-list{margin:6px 0 0;padding-left:18px;font-size:.86rem;line-height:1.55;color:#cbd5e1}
+    .guide-list{margin:6px 0 0;padding-left:18px;font-size:.85rem;line-height:1.52;color:#cbd5e1}
     .guide-list li{margin-bottom:4px}
     .pill-mini{font-size:.7rem;color:var(--muted);background:var(--bg);border:1px solid var(--border);padding:2px 7px;border-radius:999px}
   </style>
@@ -71,7 +81,7 @@
   <div class="hdr-row">
     <div>
       <h1>🏠 Hemkompendium</h1>
-      <div class="sub" id="hdrSub">Laddar dina prylar & scheman…</div>
+      <div class="sub" id="hdrSub">Laddar…</div>
     </div>
     <button class="chip" id="notifQuickBtn" title="Notiser">🔔</button>
   </div>
@@ -115,55 +125,110 @@
       <button class="chip" data-gtag="Skor & Läder">Skor &amp; Läder</button>
       <button class="chip" data-gtag="Latex">Latex</button>
     </div>
-
-    <!-- Allmän kläd- & textilvårdsguide -->
     <div class="card" id="guideGeneral">
       <div class="item-hdr"><b style="font-size:1.02rem">👕 Kläd-, sko- &amp; textilvård</b><span class="pill-mini">Allmän guide</span></div>
       <div class="section-title">Grundregler</div>
       <ul class="guide-list">
-        <li><b>Vädra före tvätt:</b> Ylle, jeans och stickat mår bäst av vädring – tvätta bara när det verkligen behövs.</li>
-        <li><b>Tvätta svalare &amp; ut-och-in:</b> 30 °C skonar både färg, tryck och resår. Stäng dragkedjor och knappar.</li>
-        <li><b>Sköljmedel:</b> Undvik på träningskläder, underkläder, funktionsplagg och handdukar (försämrar uppsugning &amp; elasto-fibrer).</li>
-        <li><b>Skor &amp; läder:</b> Låt skorna vila 24 h mellan användning, använd skoblock och impregnera inför regn/vinter.</li>
+        <li><b>Vädra före tvätt:</b> Ylle, jeans och stickat mår bäst av vädring.</li>
+        <li><b>Tvätta svalare &amp; ut-och-in:</b> 30 °C skonar färg, tryck och resår.</li>
+        <li><b>Sköljmedel:</b> Undvik på funktionsplagg, underkläder &amp; handdukar.</li>
+        <li><b>Skor &amp; läder:</b> Vila 24 h mellan bruk, skoblock &amp; impregnera.</li>
       </ul>
     </div>
-
-    <!-- Visas bara när taggen "Latex" är vald -->
     <div class="card hidden" id="guideLatex">
       <div class="item-hdr"><b style="font-size:1.02rem">Skötselguide – Latex</b><span class="pill-mini">Materialtagg</span></div>
       <div class="section-title">Efter varje användning</div>
       <ul class="guide-list">
-        <li>Handtvätta direkt i <b>ljummet vatten + mild olje-/silikonfri tvål</b> (in- och utsida).</li>
+        <li>Handtvätta i <b>ljummet vatten + mild olje-/silikonfri tvål</b> (in- och utsida).</li>
         <li>Häng på <b>plast- eller trägalge</b> i skugga (aldrig metall eller solljus).</li>
         <li>Vänd ut-och-in när utsidan torkat så insidan torkar helt.</li>
-        <li>Polera in <b>100 % ren silikonolja</b> (t.ex. Vivishine) eller pudra lätt med <b>ren oparfymerad talk</b>.</li>
+        <li>Polera in <b>100 % ren silikonolja</b> (t.ex. Vivishine) eller pudra med <b>ren oparfymerad talk</b>.</li>
         <li>Förvara <b>färgseparerat, mörkt och svalt</b> i plaggpåse.</li>
       </ul>
       <div class="section-title">Undvik alltid</div>
       <ul class="guide-list">
-        <li><b>Oljor/fetter/krämer/vaselin/mineralolja</b> – bryter ner gummit.</li>
-        <li><b>Koppar, mässing, rost &amp; nickel</b> – missfärgar ljusa plagg permanent.</li>
-        <li><b>UV / direkt solljus / elementvärme</b> – gör materialet sprött &amp; klibbigt.</li>
-        <li>Tvättmaskin, torktumlare, sköljmedel, blekmedel, sprit/aceton.</li>
+        <li><b>Oljor/fetter/krämer/vaselin</b>, <b>koppar/mässing/rost/nickel</b>, <b>UV/värme</b>, tvättmaskin &amp; sköljmedel.</li>
       </ul>
-      <div class="section-title">Småskador</div>
-      <p class="t-note">Lagas med <b>latexlim (rubber cement)</b> + liten latexlapp på insidan efter lätt rengöring av just limytan.</p>
     </div>
-
     <div class="section-title">Plaggrutiner</div>
     <div id="garmentTasks"></div>
   </section>
 
-  <!-- TAB 4: INSTÄLLNINGAR & DATA -->
+  <!-- TAB 4: ATT KÖPA -->
+  <section id="tab-shop" class="hidden">
+    <div class="shop-top">
+      <input id="shopSearch" class="search" style="margin:0;flex:1" type="search" placeholder="Sök pryl, rum, tagg eller notering…" />
+      <button class="btn btn-primary" id="btnToggleShopForm">+ Lägg till</button>
+    </div>
+
+    <div class="card hidden" id="shopFormCard">
+      <b id="shopFormTitle">➕ Lägg till i Att köpa</b>
+      <input type="hidden" id="sfId" />
+      <label>Vad är det?</label>
+      <input id="sfName" placeholder="T.ex. Ångmopp eller Reservelement" />
+      <div class="grid2">
+        <div>
+          <label>Vart i hemmet (Rum)</label>
+          <input id="sfRoom" placeholder="Kök, Sovrum, Hall…" />
+        </div>
+        <div>
+          <label>Prioritet (1–5)</label>
+          <select id="sfPrio">
+            <option value="1">🔴 1 · Akut</option>
+            <option value="2">🟠 2 · Extra pengar</option>
+            <option value="3" selected>🟡 3 · Bra att ha</option>
+            <option value="4">🔵 4 · Want</option>
+            <option value="5">🟣 5 · Framtid</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid2">
+        <div>
+          <label>Pris (valfritt)</label>
+          <input id="sfPrice" placeholder="T.ex. 299 kr" />
+        </div>
+        <div>
+          <label>Antal</label>
+          <input id="sfQty" type="number" min="1" value="1" />
+        </div>
+      </div>
+      <label>Egna taggar (komma-separerade)</label>
+      <input id="sfTags" placeholder="T.ex. Belysning, Förvaring, Akut" />
+      <label>Länk (URL)</label>
+      <input id="sfUrl" placeholder="https://…" />
+      <label>Notering</label>
+      <input id="sfNote" placeholder="Färg, mått, kommentar…" />
+      <div class="btn-row">
+        <button class="btn btn-primary" id="btnSaveShop">Spara</button>
+        <button class="btn" id="btnCancelShop">Avbryt</button>
+      </div>
+    </div>
+
+    <div class="chips" id="shopPrioChips">
+      <button class="chip active" data-sprio="active">Alla (1–4)</button>
+      <button class="chip" data-sprio="1">🔴 Akut</button>
+      <button class="chip" data-sprio="2">🟠 Extra pengar</button>
+      <button class="chip" data-sprio="3">🟡 Bra att ha</button>
+      <button class="chip" data-sprio="4">🔵 Want</button>
+      <button class="chip" data-sprio="5">🟣 Framtid</button>
+      <button class="chip" data-sprio="bought">✅ Köpta</button>
+    </div>
+    <div class="chips" id="shopRoomChips"></div>
+    <div class="chips" id="shopTagChips"></div>
+    <div class="sub" id="shopCount" style="margin:2px 0 8px"></div>
+    <div id="shopList"></div>
+  </section>
+
+  <!-- TAB 5: MER / DATA -->
   <section id="tab-settings" class="hidden">
     <div class="card">
-      <b>➕ Lägg till ny uppgift</b>
+      <b>➕ Lägg till ny underhållsuppgift</b>
       <label>Pryl / ID</label>
       <select id="addTaskItem"></select>
       <label>Titel</label>
       <input id="addTaskTitle" placeholder="T.ex. Impregnera vinterjacka" />
-      <label>Tagg (valfritt – t.ex. Vardagsplagg, Skor &amp; Läder, Latex)</label>
-      <input id="addTaskTag" placeholder="Lämna tom om ej behövs" />
+      <label>Tagg (valfritt)</label>
+      <input id="addTaskTag" placeholder="Vardagsplagg, Skor & Läder, Latex…" />
       <label>Intervall</label>
       <select id="addTaskInt">
         <option value="7">Veckovis (7 dagar)</option>
@@ -194,8 +259,8 @@
 
     <div class="card">
       <b>🔄 Importera / slå ihop JSON (uppdatera via mig!)</b>
-      <p class="t-note">Klistra in en JSON-snutt här – <b>dina tidigare avbockningar &amp; datum sparas kvar!</b></p>
-      <textarea id="jsonImport" placeholder='{"items":[...],"tasks":[...]}'></textarea>
+      <p class="t-note">Stöder <code>items</code>, <code>tasks</code> och <code>shopping</code>. <b>Tidigare avbockningar &amp; köpt-status bevaras!</b></p>
+      <textarea id="jsonImport" placeholder='{"items":[...],"tasks":[...],"shopping":[...]}'></textarea>
       <div class="btn-row">
         <button class="btn btn-primary" id="btnImportJson">Slå ihop JSON</button>
         <button class="btn" id="btnExportJson">Exportera backup</button>
@@ -216,7 +281,7 @@
     </div>
 
     <div class="card">
-      <b>🎨 Generera PWA-ikoner (för PWABuilder → APK)</b>
+      <b>🎨 Generera PWA-ikoner</b>
       <div class="btn-row">
         <button class="btn" id="btnIcon192">Ladda ner icon-192</button>
         <button class="btn" id="btnIcon512">Ladda ner icon-512</button>
@@ -229,15 +294,27 @@
   <button class="active" data-tab="tasks"><span class="ico">✅</span>Att göra</button>
   <button data-tab="items"><span class="ico">📦</span>Prylar</button>
   <button data-tab="garments"><span class="ico">👕</span>Plagg</button>
+  <button data-tab="shop"><span class="ico">🛒</span>Köpa</button>
   <button data-tab="settings"><span class="ico">⚙️</span>Mer</button>
 </nav>
 
 <script>
 const KEY = 'hemkompendium_state_v1';
-let state = { items: [], tasks: [] };
+let state = { items: [], tasks: [], shopping: [] };
 let intFilter = 'all';
 let roomFilter = 'Alla';
 let garmentFilter = 'Alla';
+let shopPrio = 'active';
+let shopRoom = 'Alla';
+let shopTag = 'Alla';
+
+const PRIO_LABEL = {
+  1: '🔴 Akut',
+  2: '🟠 Extra pengar',
+  3: '🟡 Bra att ha',
+  4: '🔵 Want',
+  5: '🟣 Framtid'
+};
 
 const $ = (s) => document.querySelector(s);
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -283,7 +360,9 @@ function dueInfo(t) {
 
 function mergeIncoming(incoming, keepHistory = true) {
   if (!incoming || typeof incoming !== 'object') throw new Error('Ogiltigt format');
-  let addedI = 0, addedT = 0;
+  if (!Array.isArray(state.shopping)) state.shopping = [];
+  let addedI = 0, addedT = 0, addedS = 0;
+
   if (Array.isArray(incoming.items)) {
     const map = new Map(state.items.map((x) => [x.id, x]));
     for (const it of incoming.items) {
@@ -293,6 +372,7 @@ function mergeIncoming(incoming, keepHistory = true) {
     }
     state.items = Array.from(map.values());
   }
+
   if (Array.isArray(incoming.tasks)) {
     const map = new Map(state.tasks.map((x) => [x.id, x]));
     for (const tk of incoming.tasks) {
@@ -307,14 +387,30 @@ function mergeIncoming(incoming, keepHistory = true) {
     }
     state.tasks = Array.from(map.values());
   }
+
+  if (Array.isArray(incoming.shopping)) {
+    const map = new Map(state.shopping.map((x) => [x.id, x]));
+    for (const sp of incoming.shopping) {
+      if (!sp.id || !sp.name) continue;
+      const tags = Array.isArray(sp.tags) ? sp.tags : [];
+      if (map.has(sp.id)) {
+        const old = map.get(sp.id);
+        map.set(sp.id, { ...old, ...sp, tags: tags.length ? tags : (old.tags || []), bought: keepHistory ? (old.bought ?? sp.bought ?? false) : !!sp.bought });
+      } else {
+        map.set(sp.id, { ...sp, tags, bought: !!sp.bought, qty: sp.qty || 1, priority: Number(sp.priority) || 3 });
+        addedS++;
+      }
+    }
+    state.shopping = Array.from(map.values());
+  }
   save();
-  return { addedI, addedT };
+  return { addedI, addedT, addedS };
 }
 
 async function initData(forceReload = false) {
   const saved = localStorage.getItem(KEY);
   if (saved && !forceReload) {
-    try { state = JSON.parse(saved); } catch {}
+    try { state = JSON.parse(saved); if (!Array.isArray(state.shopping)) state.shopping = []; } catch {}
   }
   if (!state.tasks.length || forceReload) {
     try {
@@ -335,23 +431,20 @@ function renderTaskCard(t) {
   const item = state.items.find((i) => i.id === t.itemId);
   const tag = taskTag(t);
   const recentlyDone = t.lastDone && (Date.now() - new Date(t.lastDone).getTime()) < 1000 * 3600 * 12;
-  return `
-    <div class="card">
-      <div class="task-row">
-        <button class="chk ${recentlyDone ? 'done' : ''}" data-done="${esc(t.id)}" title="Markera som gjord">✓</button>
-        <div class="t-body">
-          <div class="t-title">${esc(t.title)}</div>
-          <div class="t-meta">
-            <span class="badge ${badgeCls}">${esc(d.text)}</span>
-            <span class="badge">${esc(intLabel(t.intervalDays))}</span>
-            ${tag ? `<span class="badge b-tag">${esc(tag)}</span>` : ''}
-            <span class="badge">${esc(t.itemId)} ${item ? '· ' + esc(item.name) : ''}</span>
-          </div>
-          ${t.notes ? `<div class="t-note">${esc(t.notes)}</div>` : ''}
-        </div>
-        <button class="icon-btn" data-del="${esc(t.id)}" title="Ta bort">🗑</button>
+  return `<div class="card"><div class="task-row">
+    <button class="chk ${recentlyDone ? 'done' : ''}" data-done="${esc(t.id)}" title="Markera som gjord">✓</button>
+    <div class="t-body">
+      <div class="t-title">${esc(t.title)}</div>
+      <div class="t-meta">
+        <span class="badge ${badgeCls}">${esc(d.text)}</span>
+        <span class="badge">${esc(intLabel(t.intervalDays))}</span>
+        ${tag ? `<span class="badge b-blu">${esc(tag)}</span>` : ''}
+        <span class="badge">${esc(t.itemId)} ${item ? '· ' + esc(item.name) : ''}</span>
       </div>
-    </div>`;
+      ${t.notes ? `<div class="t-note">${esc(t.notes)}</div>` : ''}
+    </div>
+    <button class="icon-btn" data-del="${esc(t.id)}" title="Ta bort">🗑</button>
+  </div></div>`;
 }
 
 function renderTasks() {
@@ -364,20 +457,17 @@ function renderTasks() {
   $('#sOver').textContent = over;
   $('#sSoon').textContent = soon;
   $('#sOk').textContent = ok;
-  $('#hdrSub').textContent = `${state.items.length} prylar · ${state.tasks.length} rutiner`;
+  $('#hdrSub').textContent = `${state.items.length} prylar · ${state.tasks.length} rutiner · ${(state.shopping || []).filter(s => !s.bought).length} att köpa`;
 
   const list = state.tasks
     .filter((t) => {
       if (intFilter === 'due') {
         const s = dueInfo(t).status;
         if (s !== 'overdue' && s !== 'soon') return false;
-      } else if (intFilter !== 'all' && String(t.intervalDays) !== intFilter) {
-        return false;
-      }
+      } else if (intFilter !== 'all' && String(t.intervalDays) !== intFilter) return false;
       if (!q) return true;
       const item = state.items.find((i) => i.id === t.itemId);
-      const hay = `${t.title} ${t.notes || ''} ${t.itemId} ${t.category || ''} ${taskTag(t)} ${item ? item.name + ' ' + item.model : ''}`.toLowerCase();
-      return hay.includes(q);
+      return `${t.title} ${t.notes || ''} ${t.itemId} ${t.category || ''} ${taskTag(t)} ${item ? item.name + ' ' + item.model : ''}`.toLowerCase().includes(q);
     })
     .sort((a, b) => dueInfo(a).daysLeft - dueInfo(b).daysLeft);
 
@@ -409,11 +499,58 @@ function renderItems() {
 function renderGarments() {
   $('#guideGeneral').classList.toggle('hidden', garmentFilter === 'Latex');
   $('#guideLatex').classList.toggle('hidden', garmentFilter !== 'Latex');
-  const list = state.tasks
-    .filter(isGarmentTask)
-    .filter((t) => garmentFilter === 'Alla' || taskTag(t) === garmentFilter)
-    .sort((a, b) => dueInfo(a).daysLeft - dueInfo(b).daysLeft);
-  $('#garmentTasks').innerHTML = list.length ? list.map(renderTaskCard).join('') : '<div class="card"><div class="t-note">Inga plaggrutiner under denna tagg ännu. Lägg till under <b>Mer</b> eller importera JSON.</div></div>';
+  const list = state.tasks.filter(isGarmentTask).filter((t) => garmentFilter === 'Alla' || taskTag(t) === garmentFilter).sort((a, b) => dueInfo(a).daysLeft - dueInfo(b).daysLeft);
+  $('#garmentTasks').innerHTML = list.length ? list.map(renderTaskCard).join('') : '<div class="card"><div class="t-note">Inga plaggrutiner här ännu.</div></div>';
+}
+
+function renderShop() {
+  const all = state.shopping || [];
+  const rooms = ['Alla', ...new Set(all.map((s) => s.room || 'Övrigt'))];
+  const tags = ['Alla', ...new Set(all.flatMap((s) => Array.isArray(s.tags) ? s.tags : []))].sort((a,b) => a === 'Alla' ? -1 : b === 'Alla' ? 1 : a.localeCompare(b,'sv'));
+  $('#shopRoomChips').innerHTML = rooms.map((r) => `<button class="chip ${r === shopRoom ? 'active' : ''}" data-sroom="${esc(r)}">${esc(r)}</button>`).join('');
+  $('#shopTagChips').innerHTML = tags.map((t) => `<button class="chip ${t === shopTag ? 'active' : ''}" data-stag="${esc(t)}">#${esc(t)}</button>`).join('');
+
+  const q = $('#shopSearch').value.trim().toLowerCase();
+  const list = all.filter((s) => {
+    if (shopPrio === 'bought') { if (!s.bought) return false; }
+    else {
+      if (s.bought) return false;
+      if (shopPrio === 'active') {
+        if (shopTag !== 'Latex' && Number(s.priority) === 5) return false;
+      } else if (String(s.priority) !== shopPrio) return false;
+    }
+    if (shopRoom !== 'Alla' && (s.room || 'Övrigt') !== shopRoom) return false;
+    if (shopTag !== 'Alla' && !(s.tags || []).includes(shopTag)) return false;
+    if (!q) return true;
+    return `${s.name} ${s.room} ${s.note || ''} ${s.price || ''} ${(s.tags || []).join(' ')}`.toLowerCase().includes(q);
+  }).sort((a, b) => (a.priority || 3) - (b.priority || 3) || a.name.localeCompare(b.name, 'sv'));
+
+  $('#shopCount').textContent = `Visar ${list.length} av ${all.length} poster` + (shopPrio === 'active' && shopTag !== 'Latex' ? ' (prio 5 / Framtid döljs – klicka 🟣 Framtid)' : '');
+
+  $('#shopList').innerHTML = list.length ? list.map((s) => {
+    const p = Number(s.priority) || 3;
+    return `<div class="card ${s.bought ? 'bought' : ''}">
+      <div class="task-row">
+        <button class="chk ${s.bought ? 'done' : ''}" data-sbought="${esc(s.id)}" title="Markera som köpt">✓</button>
+        <div class="t-body">
+          <div class="t-title">${esc(s.name)}</div>
+          <div class="t-meta">
+            <span class="badge p-${p}">${esc(PRIO_LABEL[p] || '🟡 Bra att ha')}</span>
+            <span class="badge">${esc(s.room || 'Övrigt')}</span>
+            ${s.qty > 1 ? `<span class="badge">${esc(s.qty)} st</span>` : ''}
+            ${s.price ? `<span class="badge b-ok">${esc(s.price)}</span>` : ''}
+            ${(s.tags || []).map((tg) => `<span class="badge b-tag">#${esc(tg)}</span>`).join('')}
+          </div>
+          ${s.note ? `<div class="t-note">${esc(s.note)}</div>` : ''}
+          ${s.url ? `<a class="link-btn" href="${esc(s.url)}" target="_blank" rel="noopener">Öppna länk ↗</a>` : ''}
+        </div>
+        <div class="shop-actions">
+          <button class="icon-btn" data-sedit="${esc(s.id)}" title="Redigera">✏️</button>
+          <button class="icon-btn" data-sdel="${esc(s.id)}" title="Ta bort">🗑</button>
+        </div>
+      </div>
+    </div>`;
+  }).join('') : '<div class="card"><div class="t-note">Inga saker matchade filtret. Importera CSV-JSON under <b>Mer</b> eller tryck <b>+ Lägg till</b>!</div></div>';
 }
 
 function renderSelect() {
@@ -424,7 +561,21 @@ function renderAll() {
   renderTasks();
   renderItems();
   renderGarments();
+  renderShop();
   renderSelect();
+}
+
+function resetShopForm() {
+  $('#sfId').value = '';
+  $('#sfName').value = '';
+  $('#sfRoom').value = '';
+  $('#sfPrio').value = '3';
+  $('#sfPrice').value = '';
+  $('#sfQty').value = '1';
+  $('#sfTags').value = '';
+  $('#sfUrl').value = '';
+  $('#sfNote').value = '';
+  $('#shopFormTitle').textContent = '➕ Lägg till i Att köpa';
 }
 
 function downloadFile(name, content, type = 'text/plain') {
@@ -439,26 +590,16 @@ function makeIcon(size) {
   const c = document.createElement('canvas');
   c.width = c.height = size;
   const x = c.getContext('2d');
-  x.fillStyle = '#0b1120';
-  x.fillRect(0, 0, size, size);
+  x.fillStyle = '#0b1120'; x.fillRect(0, 0, size, size);
   const g = x.createLinearGradient(0, 0, size, size);
-  g.addColorStop(0, '#0ea5e9');
-  g.addColorStop(1, '#2563eb');
+  g.addColorStop(0, '#0ea5e9'); g.addColorStop(1, '#2563eb');
   x.fillStyle = g;
   const pad = size * 0.1, r = size * 0.22;
-  x.beginPath();
-  x.roundRect(pad, pad, size - pad * 2, size - pad * 2, r);
-  x.fill();
-  x.fillStyle = '#ffffff';
-  x.font = `bold ${Math.round(size * 0.44)}px system-ui,sans-serif`;
-  x.textAlign = 'center';
-  x.textBaseline = 'middle';
-  x.fillText('HK', size / 2, size / 2 + size * 0.03);
+  x.beginPath(); x.roundRect(pad, pad, size - pad * 2, size - pad * 2, r); x.fill();
+  x.fillStyle = '#ffffff'; x.font = `bold ${Math.round(size * 0.44)}px system-ui,sans-serif`;
+  x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('HK', size / 2, size / 2 + size * 0.03);
   c.toBlob((blob) => {
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = `icon-${size}.png`;
-    a.click();
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `icon-${size}.png`; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1500);
   }, 'image/png');
 }
@@ -466,32 +607,15 @@ function makeIcon(size) {
 function exportIcs() {
   const pad = (n) => String(n).padStart(2, '0');
   const fmtDate = (d) => `${d.getUTCFullYear()}${pad(d.getUTCMonth()+1)}${pad(d.getUTCDate())}T090000Z`;
-  const rrule = (days) => ({
-    7: 'FREQ=WEEKLY',
-    30: 'FREQ=MONTHLY',
-    90: 'FREQ=MONTHLY;INTERVAL=3',
-    180: 'FREQ=MONTHLY;INTERVAL=6',
-    365: 'FREQ=YEARLY'
-  })[days] || `FREQ=DAILY;INTERVAL=${days}`;
-
+  const rrule = (days) => ({7:'FREQ=WEEKLY',30:'FREQ=MONTHLY',90:'FREQ=MONTHLY;INTERVAL=3',180:'FREQ=MONTHLY;INTERVAL=6',365:'FREQ=YEARLY'})[days] || `FREQ=DAILY;INTERVAL=${days}`;
   const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Hemkompendium//SV','CALSCALE:GREGORIAN'];
   state.tasks.forEach((t) => {
     const base = t.lastDone ? new Date(new Date(t.lastDone).getTime() + t.intervalDays * dayMs) : new Date(Date.now() + dayMs);
-    lines.push(
-      'BEGIN:VEVENT',
-      `UID:${t.id}@hemkompendium.local`,
-      `DTSTAMP:${fmtDate(new Date())}`,
-      `DTSTART:${fmtDate(base)}`,
-      `RRULE:${rrule(t.intervalDays)}`,
-      `SUMMARY:[${t.itemId}] ${t.title.replace(/[\r\n,;]/g,' ')}`,
-      `DESCRIPTION:${(t.notes || '').replace(/[\r\n,;]/g,' ')}`,
-      'BEGIN:VALARM','TRIGGER:-PT0M','ACTION:DISPLAY',`DESCRIPTION:${t.title.replace(/[\r\n,;]/g,' ')}`,'END:VALARM',
-      'END:VEVENT'
-    );
+    lines.push('BEGIN:VEVENT',`UID:${t.id}@hemkompendium.local`,`DTSTAMP:${fmtDate(new Date())}`,`DTSTART:${fmtDate(base)}`,`RRULE:${rrule(t.intervalDays)}`,`SUMMARY:[${t.itemId}] ${t.title.replace(/[\r\n,;]/g,' ')}`,`DESCRIPTION:${(t.notes||'').replace(/[\r\n,;]/g,' ')}`,'BEGIN:VALARM','TRIGGER:-PT0M','ACTION:DISPLAY',`DESCRIPTION:${t.title.replace(/[\r\n,;]/g,' ')}`,'END:VALARM','END:VEVENT');
   });
   lines.push('END:VCALENDAR');
   downloadFile('hemkompendium-notiser.ics', lines.join('\r\n'), 'text/calendar');
-  toast('Kalenderfil nedladdad! Importera i mobilen.');
+  toast('Kalenderfil nedladdad!');
 }
 
 async function notifyCheck(isTest = false) {
@@ -502,126 +626,143 @@ async function notifyCheck(isTest = false) {
   const soon = state.tasks.filter((t) => dueInfo(t).status === 'soon').length;
   const body = isTest ? `Notiser funkar! (${overdue} försenade, ${soon} snart.)` : `${overdue} försenade och ${soon} inom 7 dagar.`;
   if (navigator.serviceWorker && navigator.serviceWorker.ready) {
-    const reg = await navigator.serviceWorker.ready;
-    reg.showNotification('Hemkompendium', { body, icon: './icon-192.png' });
-  } else {
-    new Notification('Hemkompendium', { body });
-  }
+    (await navigator.serviceWorker.ready).showNotification('Hemkompendium', { body, icon: './icon-192.png' });
+  } else new Notification('Hemkompendium', { body });
 }
 
 document.querySelectorAll('.nav button').forEach((b) => {
   b.addEventListener('click', () => {
     document.querySelectorAll('.nav button').forEach((x) => x.classList.remove('active'));
     b.classList.add('active');
-    ['tasks','items','garments','settings'].forEach((t) => $(`#tab-${t}`).classList.toggle('hidden', t !== b.dataset.tab));
+    ['tasks','items','garments','shop','settings'].forEach((t) => $(`#tab-${t}`).classList.toggle('hidden', t !== b.dataset.tab));
   });
 });
 
 $('#intervalChips').addEventListener('click', (e) => {
-  const b = e.target.closest('[data-int]');
-  if (!b) return;
+  const b = e.target.closest('[data-int]'); if (!b) return;
   intFilter = b.dataset.int;
   document.querySelectorAll('#intervalChips .chip').forEach((x) => x.classList.remove('active'));
-  b.classList.add('active');
-  renderTasks();
+  b.classList.add('active'); renderTasks();
 });
-
-$('#roomChips').addEventListener('click', (e) => {
-  const b = e.target.closest('[data-room]');
-  if (!b) return;
-  roomFilter = b.dataset.room;
-  renderItems();
-});
-
+$('#roomChips').addEventListener('click', (e) => { const b = e.target.closest('[data-room]'); if (!b) return; roomFilter = b.dataset.room; renderItems(); });
 $('#garmentChips').addEventListener('click', (e) => {
-  const b = e.target.closest('[data-gtag]');
-  if (!b) return;
+  const b = e.target.closest('[data-gtag]'); if (!b) return;
   garmentFilter = b.dataset.gtag;
   document.querySelectorAll('#garmentChips .chip').forEach((x) => x.classList.remove('active'));
-  b.classList.add('active');
-  renderGarments();
+  b.classList.add('active'); renderGarments();
 });
+$('#shopPrioChips').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-sprio]'); if (!b) return;
+  shopPrio = b.dataset.sprio;
+  document.querySelectorAll('#shopPrioChips .chip').forEach((x) => x.classList.remove('active'));
+  b.classList.add('active'); renderShop();
+});
+$('#shopRoomChips').addEventListener('click', (e) => { const b = e.target.closest('[data-sroom]'); if (!b) return; shopRoom = b.dataset.sroom; renderShop(); });
+$('#shopTagChips').addEventListener('click', (e) => { const b = e.target.closest('[data-stag]'); if (!b) return; shopTag = b.dataset.stag; renderShop(); });
 
 $('#taskSearch').addEventListener('input', renderTasks);
 $('#itemSearch').addEventListener('input', renderItems);
+$('#shopSearch').addEventListener('input', renderShop);
+
+$('#btnToggleShopForm').addEventListener('click', () => { resetShopForm(); $('#shopFormCard').classList.toggle('hidden'); });
+$('#btnCancelShop').addEventListener('click', () => { $('#shopFormCard').classList.add('hidden'); resetShopForm(); });
+$('#btnSaveShop').addEventListener('click', () => {
+  const name = $('#sfName').value.trim();
+  if (!name) return toast('Skriv vad det är för något!');
+  const id = $('#sfId').value || ('s_' + Date.now());
+  const tags = $('#sfTags').value.split(',').map((t) => t.trim()).filter(Boolean);
+  const entry = {
+    id, name,
+    room: $('#sfRoom').value.trim() || 'Övrigt',
+    priority: Number($('#sfPrio').value) || 3,
+    price: $('#sfPrice').value.trim(),
+    qty: Math.max(1, Number($('#sfQty').value) || 1),
+    tags,
+    url: $('#sfUrl').value.trim(),
+    note: $('#sfNote').value.trim()
+  };
+  mergeIncoming({ shopping: [entry] }, true);
+  $('#shopFormCard').classList.add('hidden');
+  resetShopForm(); renderAll(); toast('Sparat i Att köpa!');
+});
 
 document.body.addEventListener('click', (e) => {
   const doneBtn = e.target.closest('[data-done]');
   if (doneBtn) {
     const t = state.tasks.find((x) => x.id === doneBtn.dataset.done);
-    if (t) {
-      t.lastDone = new Date().toISOString();
-      save();
-      renderAll();
-      toast(`Avbockad! Nästa om ${t.intervalDays} dagar.`);
-    }
+    if (t) { t.lastDone = new Date().toISOString(); save(); renderAll(); toast(`Avbockad! Nästa om ${t.intervalDays} d.`); }
     return;
   }
   const delBtn = e.target.closest('[data-del]');
-  if (delBtn && confirm('Ta bort den här uppgiften?')) {
+  if (delBtn && confirm('Ta bort uppgiften?')) {
     state.tasks = state.tasks.filter((x) => x.id !== delBtn.dataset.del);
-    save();
-    renderAll();
-    toast('Uppgift borttagen.');
+    save(); renderAll(); toast('Borttagen.'); return;
+  }
+  const sb = e.target.closest('[data-sbought]');
+  if (sb) {
+    const s = state.shopping.find((x) => x.id === sb.dataset.sbought);
+    if (s) { s.bought = !s.bought; save(); renderAll(); toast(s.bought ? 'Markerad som köpt!' : 'Återställd.'); }
+    return;
+  }
+  const se = e.target.closest('[data-sedit]');
+  if (se) {
+    const s = state.shopping.find((x) => x.id === se.dataset.sedit);
+    if (!s) return;
+    $('#sfId').value = s.id;
+    $('#sfName').value = s.name || '';
+    $('#sfRoom').value = s.room || '';
+    $('#sfPrio').value = String(s.priority || 3);
+    $('#sfPrice').value = s.price || '';
+    $('#sfQty').value = String(s.qty || 1);
+    $('#sfTags').value = (s.tags || []).join(', ');
+    $('#sfUrl').value = s.url || '';
+    $('#sfNote').value = s.note || '';
+    $('#shopFormTitle').textContent = '✏️ Redigera post';
+    $('#shopFormCard').classList.remove('hidden');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    return;
+  }
+  const sd = e.target.closest('[data-sdel]');
+  if (sd && confirm('Ta bort från Att köpa?')) {
+    state.shopping = state.shopping.filter((x) => x.id !== sd.dataset.sdel);
+    save(); renderAll(); toast('Borttagen.');
   }
 });
 
 $('#btnAddTask').addEventListener('click', () => {
-  const title = $('#addTaskTitle').value.trim();
-  if (!title) return toast('Skriv en titel först!');
+  const title = $('#addTaskTitle').value.trim(); if (!title) return toast('Skriv en titel!');
   const item = state.items.find((i) => i.id === $('#addTaskItem').value) || {};
-  const tag = $('#addTaskTag').value.trim();
-  state.tasks.push({
-    id: 't' + Date.now(),
-    itemId: item.id || $('#addTaskItem').value,
-    category: item.room === 'Latex' ? 'Plagg' : (item.room || 'Övrigt'),
-    tag,
-    title,
-    intervalDays: Number($('#addTaskInt').value),
-    lastDone: null,
-    notes: $('#addTaskNote').value.trim()
-  });
-  $('#addTaskTitle').value = '';
-  $('#addTaskTag').value = '';
-  $('#addTaskNote').value = '';
+  state.tasks.push({ id:'t'+Date.now(), itemId:item.id||$('#addTaskItem').value, category:item.room==='Latex'?'Plagg':(item.room||'Övrigt'), tag:$('#addTaskTag').value.trim(), title, intervalDays:Number($('#addTaskInt').value), lastDone:null, notes:$('#addTaskNote').value.trim() });
+  $('#addTaskTitle').value=''; $('#addTaskTag').value=''; $('#addTaskNote').value='';
   save(); renderAll(); toast('Uppgift tillagd!');
 });
 
 $('#btnAddItem').addEventListener('click', () => {
-  const id = $('#addItemId').value.trim();
-  const name = $('#addItemName').value.trim();
+  const id=$('#addItemId').value.trim(), name=$('#addItemName').value.trim();
   if (!id || !name) return toast('Ange både ID och namn!');
-  mergeIncoming({ items: [{ id, name, room: $('#addItemRoom').value.trim() || 'Övrigt', model: $('#addItemModel').value.trim(), notes: $('#addItemNotes').value.trim() }] }, true);
+  mergeIncoming({ items:[{ id, name, room:$('#addItemRoom').value.trim()||'Övrigt', model:$('#addItemModel').value.trim(), notes:$('#addItemNotes').value.trim() }] }, true);
   ['#addItemId','#addItemName','#addItemRoom','#addItemModel','#addItemNotes'].forEach((s) => $(s).value = '');
   renderAll(); toast('Pryl tillagd!');
 });
 
 $('#btnImportJson').addEventListener('click', () => {
   try {
-    const incoming = JSON.parse($('#jsonImport').value);
-    const { addedI, addedT } = mergeIncoming(incoming, true);
-    $('#jsonImport').value = '';
-    renderAll();
-    toast(`Klart! +${addedI} prylar, +${addedT} uppgifter.`);
-  } catch (err) {
-    toast('Fel i JSON: ' + err.message);
-  }
+    const { addedI, addedT, addedS } = mergeIncoming(JSON.parse($('#jsonImport').value), true);
+    $('#jsonImport').value = ''; renderAll();
+    toast(`Klart! +${addedI} prylar, +${addedT} rutiner, +${addedS} köpposter.`);
+  } catch (err) { toast('Fel i JSON: ' + err.message); }
 });
 
 $('#btnExportJson').addEventListener('click', () => {
   downloadFile('hemkompendium-backup.json', JSON.stringify(state, null, 2), 'application/json');
   toast('Backup nedladdad!');
 });
-
 $('#btnReloadSeed').addEventListener('click', () => initData(true));
 $('#btnResetAll').addEventListener('click', () => {
   if (confirm('Nollställa alla avbockningar och ladda om data.json?')) {
-    localStorage.removeItem(KEY);
-    state = { items: [], tasks: [] };
-    initData(true);
+    localStorage.removeItem(KEY); state = { items:[], tasks:[], shopping:[] }; initData(true);
   }
 });
-
 $('#btnExportIcs').addEventListener('click', exportIcs);
 $('#btnTestNotif').addEventListener('click', () => notifyCheck(true));
 $('#notifQuickBtn').addEventListener('click', () => notifyCheck(false));
@@ -631,7 +772,6 @@ $('#btnIcon512').addEventListener('click', () => makeIcon(512));
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
 }
-
 initData();
 </script>
 </body>
