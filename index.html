@@ -42,6 +42,7 @@
     .b-bad{background:rgba(239,68,68,.18);color:#fca5a5}
     .b-warn{background:rgba(245,158,11,.18);color:#fcd34d}
     .b-ok{background:rgba(16,185,129,.16);color:#6ee7b7}
+    .b-tag{background:rgba(56,189,248,.14);color:#7dd3fc}
     .t-note{font-size:.8rem;color:#cbd5e1;margin-top:6px;line-height:1.4}
     .icon-btn{background:transparent;border:none;color:var(--muted);cursor:pointer;font-size:1rem;padding:4px 6px}
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--border);background:var(--card2);color:var(--text);padding:10px 14px;border-radius:10px;font-size:.88rem;font-weight:600;cursor:pointer;width:100%}
@@ -86,7 +87,7 @@
       <div class="stat"><b id="sSoon" class="c-warn">0</b><span>Inom 7 dagar</span></div>
       <div class="stat"><b id="sOk" class="c-ok">0</b><span>I fas</span></div>
     </div>
-    <input id="taskSearch" class="search" type="search" placeholder="Sök uppgift, #nummer eller rum…" />
+    <input id="taskSearch" class="search" type="search" placeholder="Sök uppgift, #nummer, tagg eller rum…" />
     <div class="chips" id="intervalChips">
       <button class="chip active" data-int="all">Alla</button>
       <button class="chip" data-int="due">Försenat / Snart</button>
@@ -106,31 +107,51 @@
     <div id="itemList"></div>
   </section>
 
-  <!-- TAB 3: LATEX -->
-  <section id="tab-latex" class="hidden">
-    <div class="card">
-      <div class="item-hdr"><b style="font-size:1.02rem">🖤 Latexkläder – Skötselguide</b><span class="pill-mini">Flickvän</span></div>
-      <p class="t-note">Framtida skötselguide för latexplagg. Alla lagrade kontroller dyker även upp under <b>Att göra</b>.</p>
-      <div class="section-title">✅ Efter varje användning</div>
+  <!-- TAB 3: PLAGG -->
+  <section id="tab-garments" class="hidden">
+    <div class="chips" id="garmentChips">
+      <button class="chip active" data-gtag="Alla">Alla</button>
+      <button class="chip" data-gtag="Vardagsplagg">Vardagsplagg</button>
+      <button class="chip" data-gtag="Skor & Läder">Skor &amp; Läder</button>
+      <button class="chip" data-gtag="Latex">Latex</button>
+    </div>
+
+    <!-- Allmän kläd- & textilvårdsguide -->
+    <div class="card" id="guideGeneral">
+      <div class="item-hdr"><b style="font-size:1.02rem">👕 Kläd-, sko- &amp; textilvård</b><span class="pill-mini">Allmän guide</span></div>
+      <div class="section-title">Grundregler</div>
+      <ul class="guide-list">
+        <li><b>Vädra före tvätt:</b> Ylle, jeans och stickat mår bäst av vädring – tvätta bara när det verkligen behövs.</li>
+        <li><b>Tvätta svalare &amp; ut-och-in:</b> 30 °C skonar både färg, tryck och resår. Stäng dragkedjor och knappar.</li>
+        <li><b>Sköljmedel:</b> Undvik på träningskläder, underkläder, funktionsplagg och handdukar (försämrar uppsugning &amp; elasto-fibrer).</li>
+        <li><b>Skor &amp; läder:</b> Låt skorna vila 24 h mellan användning, använd skoblock och impregnera inför regn/vinter.</li>
+      </ul>
+    </div>
+
+    <!-- Visas bara när taggen "Latex" är vald -->
+    <div class="card hidden" id="guideLatex">
+      <div class="item-hdr"><b style="font-size:1.02rem">Skötselguide – Latex</b><span class="pill-mini">Materialtagg</span></div>
+      <div class="section-title">Efter varje användning</div>
       <ul class="guide-list">
         <li>Handtvätta direkt i <b>ljummet vatten + mild olje-/silikonfri tvål</b> (in- och utsida).</li>
-        <li>Häng på <b>plast- eller trägalge</b> i skugga (aldrig metall eller solljus!).</li>
+        <li>Häng på <b>plast- eller trägalge</b> i skugga (aldrig metall eller solljus).</li>
         <li>Vänd ut-och-in när utsidan torkat så insidan torkar helt.</li>
         <li>Polera in <b>100 % ren silikonolja</b> (t.ex. Vivishine) eller pudra lätt med <b>ren oparfymerad talk</b>.</li>
         <li>Förvara <b>färgseparerat, mörkt och svalt</b> i plaggpåse.</li>
       </ul>
-      <div class="section-title">❌ Undvik alltid (förstör latex!)</div>
+      <div class="section-title">Undvik alltid</div>
       <ul class="guide-list">
-        <li><b>Oljor/fetter/krämer/vaselin/mineralolja</b> – sväller & bryter ner gummit.</li>
-        <li><b>Koppar, mässing, rost & nickel</b> – missfärgar ljusa färger permanent.</li>
-        <li><b>UV / direkt solljus / elementvärme</b> – gör latex sprött & klibbigt.</li>
+        <li><b>Oljor/fetter/krämer/vaselin/mineralolja</b> – bryter ner gummit.</li>
+        <li><b>Koppar, mässing, rost &amp; nickel</b> – missfärgar ljusa plagg permanent.</li>
+        <li><b>UV / direkt solljus / elementvärme</b> – gör materialet sprött &amp; klibbigt.</li>
         <li>Tvättmaskin, torktumlare, sköljmedel, blekmedel, sprit/aceton.</li>
       </ul>
-      <div class="section-title">🩹 Småskador</div>
+      <div class="section-title">Småskador</div>
       <p class="t-note">Lagas med <b>latexlim (rubber cement)</b> + liten latexlapp på insidan efter lätt rengöring av just limytan.</p>
     </div>
-    <div class="section-title">Dina inlagda latex-rutiner</div>
-    <div id="latexTasks"></div>
+
+    <div class="section-title">Plaggrutiner</div>
+    <div id="garmentTasks"></div>
   </section>
 
   <!-- TAB 4: INSTÄLLNINGAR & DATA -->
@@ -140,7 +161,9 @@
       <label>Pryl / ID</label>
       <select id="addTaskItem"></select>
       <label>Titel</label>
-      <input id="addTaskTitle" placeholder="T.ex. Rengör filter i luftrenare" />
+      <input id="addTaskTitle" placeholder="T.ex. Impregnera vinterjacka" />
+      <label>Tagg (valfritt – t.ex. Vardagsplagg, Skor &amp; Läder, Latex)</label>
+      <input id="addTaskTag" placeholder="Lämna tom om ej behövs" />
       <label>Intervall</label>
       <select id="addTaskInt">
         <option value="7">Veckovis (7 dagar)</option>
@@ -161,7 +184,7 @@
       <label>Namn</label>
       <input id="addItemName" placeholder="T.ex. Ångmopp" />
       <label>Rum / Grupp</label>
-      <input id="addItemRoom" placeholder="Städ / Kök / Vardagsrum" />
+      <input id="addItemRoom" placeholder="Städ / Kök / Plagg" />
       <label>Modell / Specs</label>
       <input id="addItemModel" placeholder="Märke & modell" />
       <label>Notering</label>
@@ -171,7 +194,7 @@
 
     <div class="card">
       <b>🔄 Importera / slå ihop JSON (uppdatera via mig!)</b>
-      <p class="t-note">Klistra in en JSON-snutt här – <b>dina tidigare avbockningar & datum sparas kvar!</b></p>
+      <p class="t-note">Klistra in en JSON-snutt här – <b>dina tidigare avbockningar &amp; datum sparas kvar!</b></p>
       <textarea id="jsonImport" placeholder='{"items":[...],"tasks":[...]}'></textarea>
       <div class="btn-row">
         <button class="btn btn-primary" id="btnImportJson">Slå ihop JSON</button>
@@ -184,8 +207,8 @@
     </div>
 
     <div class="card">
-      <b>🔔 Riktiga notiser & Mobilkalender</b>
-      <p class="t-note">Androids batterisparläge kan stoppa webbnotiser. <b>Bästa tricket:</b> exportera <b>.ics-kalenderfilen</b> och importera den i din vanliga kalenderapp för 100 % pålitliga push-notiser!</p>
+      <b>🔔 Riktiga notiser &amp; Mobilkalender</b>
+      <p class="t-note">Exportera <b>.ics-kalenderfilen</b> och importera den i mobilens kalenderapp för 100 % pålitliga push-notiser.</p>
       <div class="btn-row">
         <button class="btn btn-primary" id="btnExportIcs">Exportera .ics</button>
         <button class="btn" id="btnTestNotif">Testa webbnotis</button>
@@ -194,7 +217,6 @@
 
     <div class="card">
       <b>🎨 Generera PWA-ikoner (för PWABuilder → APK)</b>
-      <p class="t-note">Klicka för att ladda ner <b>icon-192.png</b> och <b>icon-512.png</b> och ladda upp dem bredvid index.html på GitHub.</p>
       <div class="btn-row">
         <button class="btn" id="btnIcon192">Ladda ner icon-192</button>
         <button class="btn" id="btnIcon512">Ladda ner icon-512</button>
@@ -206,7 +228,7 @@
 <nav class="nav">
   <button class="active" data-tab="tasks"><span class="ico">✅</span>Att göra</button>
   <button data-tab="items"><span class="ico">📦</span>Prylar</button>
-  <button data-tab="latex"><span class="ico">🖤</span>Latex</button>
+  <button data-tab="garments"><span class="ico">👕</span>Plagg</button>
   <button data-tab="settings"><span class="ico">⚙️</span>Mer</button>
 </nav>
 
@@ -215,6 +237,7 @@ const KEY = 'hemkompendium_state_v1';
 let state = { items: [], tasks: [] };
 let intFilter = 'all';
 let roomFilter = 'Alla';
+let garmentFilter = 'Alla';
 
 const $ = (s) => document.querySelector(s);
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -234,6 +257,19 @@ function save() {
 
 function intLabel(d) {
   return ({7:'Vecka',30:'Månad',90:'3 mån',180:'6 mån',365:'År'})[d] || (d + ' d');
+}
+
+function isGarmentTask(t) {
+  const cat = (t.category || '').toLowerCase();
+  return cat === 'plagg' || cat === 'latex' || ['P01','P02','L01'].includes(t.itemId);
+}
+
+function taskTag(t) {
+  if (t.tag) return t.tag;
+  if (t.itemId === 'L01' || (t.category || '').toLowerCase() === 'latex') return 'Latex';
+  if (t.itemId === 'P02') return 'Skor & Läder';
+  if (t.itemId === 'P01') return 'Vardagsplagg';
+  return '';
 }
 
 function dueInfo(t) {
@@ -297,6 +333,7 @@ function renderTaskCard(t) {
   const d = dueInfo(t);
   const badgeCls = d.status === 'overdue' ? 'b-bad' : d.status === 'soon' ? 'b-warn' : 'b-ok';
   const item = state.items.find((i) => i.id === t.itemId);
+  const tag = taskTag(t);
   const recentlyDone = t.lastDone && (Date.now() - new Date(t.lastDone).getTime()) < 1000 * 3600 * 12;
   return `
     <div class="card">
@@ -307,6 +344,7 @@ function renderTaskCard(t) {
           <div class="t-meta">
             <span class="badge ${badgeCls}">${esc(d.text)}</span>
             <span class="badge">${esc(intLabel(t.intervalDays))}</span>
+            ${tag ? `<span class="badge b-tag">${esc(tag)}</span>` : ''}
             <span class="badge">${esc(t.itemId)} ${item ? '· ' + esc(item.name) : ''}</span>
           </div>
           ${t.notes ? `<div class="t-note">${esc(t.notes)}</div>` : ''}
@@ -338,7 +376,7 @@ function renderTasks() {
       }
       if (!q) return true;
       const item = state.items.find((i) => i.id === t.itemId);
-      const hay = `${t.title} ${t.notes || ''} ${t.itemId} ${t.category || ''} ${item ? item.name + ' ' + item.model : ''}`.toLowerCase();
+      const hay = `${t.title} ${t.notes || ''} ${t.itemId} ${t.category || ''} ${taskTag(t)} ${item ? item.name + ' ' + item.model : ''}`.toLowerCase();
       return hay.includes(q);
     })
     .sort((a, b) => dueInfo(a).daysLeft - dueInfo(b).daysLeft);
@@ -347,18 +385,20 @@ function renderTasks() {
 }
 
 function renderItems() {
-  const rooms = ['Alla', ...new Set(state.items.map((i) => i.room || 'Övrigt'))];
+  const rooms = ['Alla', ...new Set(state.items.map((i) => i.room === 'Latex' ? 'Plagg' : (i.room || 'Övrigt')))];
   $('#roomChips').innerHTML = rooms.map((r) => `<button class="chip ${r === roomFilter ? 'active' : ''}" data-room="${esc(r)}">${esc(r)}</button>`).join('');
   const q = $('#itemSearch').value.trim().toLowerCase();
   const list = state.items.filter((i) => {
-    if (roomFilter !== 'Alla' && i.room !== roomFilter) return false;
+    const normRoom = i.room === 'Latex' ? 'Plagg' : (i.room || 'Övrigt');
+    if (roomFilter !== 'Alla' && normRoom !== roomFilter) return false;
     if (!q) return true;
-    return `${i.id} ${i.name} ${i.model} ${i.notes} ${i.room}`.toLowerCase().includes(q);
+    return `${i.id} ${i.name} ${i.model} ${i.notes} ${normRoom} ${i.tag || ''}`.toLowerCase().includes(q);
   });
   $('#itemList').innerHTML = list.map((i) => {
+    const normRoom = i.room === 'Latex' ? 'Plagg' : (i.room || 'Övrigt');
     const cnt = state.tasks.filter((t) => t.itemId === i.id).length;
     return `<div class="card">
-      <div class="item-hdr"><span class="item-id">${esc(i.id)}</span><span class="badge">${esc(i.room)} · ${cnt} rutin${cnt === 1 ? '' : 'er'}</span></div>
+      <div class="item-hdr"><span class="item-id">${esc(i.id)}</span><span class="badge">${esc(normRoom)}${i.tag ? ' · ' + esc(i.tag) : ''} · ${cnt} rutin${cnt === 1 ? '' : 'er'}</span></div>
       <div class="t-title" style="margin-top:4px">${esc(i.name)}</div>
       <div class="t-meta"><span>${esc(i.model || '')}</span></div>
       ${i.notes ? `<div class="t-note">${esc(i.notes)}</div>` : ''}
@@ -366,9 +406,14 @@ function renderItems() {
   }).join('');
 }
 
-function renderLatex() {
-  const lt = state.tasks.filter((t) => t.itemId === 'L01' || t.category === 'Latex');
-  $('#latexTasks').innerHTML = lt.length ? lt.map(renderTaskCard).join('') : '<div class="card"><div class="t-note">Inga latex-rutiner tillagda än.</div></div>';
+function renderGarments() {
+  $('#guideGeneral').classList.toggle('hidden', garmentFilter === 'Latex');
+  $('#guideLatex').classList.toggle('hidden', garmentFilter !== 'Latex');
+  const list = state.tasks
+    .filter(isGarmentTask)
+    .filter((t) => garmentFilter === 'Alla' || taskTag(t) === garmentFilter)
+    .sort((a, b) => dueInfo(a).daysLeft - dueInfo(b).daysLeft);
+  $('#garmentTasks').innerHTML = list.length ? list.map(renderTaskCard).join('') : '<div class="card"><div class="t-note">Inga plaggrutiner under denna tagg ännu. Lägg till under <b>Mer</b> eller importera JSON.</div></div>';
 }
 
 function renderSelect() {
@@ -378,7 +423,7 @@ function renderSelect() {
 function renderAll() {
   renderTasks();
   renderItems();
-  renderLatex();
+  renderGarments();
   renderSelect();
 }
 
@@ -400,8 +445,7 @@ function makeIcon(size) {
   g.addColorStop(0, '#0ea5e9');
   g.addColorStop(1, '#2563eb');
   x.fillStyle = g;
-  const pad = size * 0.1;
-  const r = size * 0.22;
+  const pad = size * 0.1, r = size * 0.22;
   x.beginPath();
   x.roundRect(pad, pad, size - pad * 2, size - pad * 2, r);
   x.fill();
@@ -465,12 +509,11 @@ async function notifyCheck(isTest = false) {
   }
 }
 
-/* Events */
 document.querySelectorAll('.nav button').forEach((b) => {
   b.addEventListener('click', () => {
     document.querySelectorAll('.nav button').forEach((x) => x.classList.remove('active'));
     b.classList.add('active');
-    ['tasks','items','latex','settings'].forEach((t) => $(`#tab-${t}`).classList.toggle('hidden', t !== b.dataset.tab));
+    ['tasks','items','garments','settings'].forEach((t) => $(`#tab-${t}`).classList.toggle('hidden', t !== b.dataset.tab));
   });
 });
 
@@ -488,6 +531,15 @@ $('#roomChips').addEventListener('click', (e) => {
   if (!b) return;
   roomFilter = b.dataset.room;
   renderItems();
+});
+
+$('#garmentChips').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-gtag]');
+  if (!b) return;
+  garmentFilter = b.dataset.gtag;
+  document.querySelectorAll('#garmentChips .chip').forEach((x) => x.classList.remove('active'));
+  b.classList.add('active');
+  renderGarments();
 });
 
 $('#taskSearch').addEventListener('input', renderTasks);
@@ -517,16 +569,20 @@ document.body.addEventListener('click', (e) => {
 $('#btnAddTask').addEventListener('click', () => {
   const title = $('#addTaskTitle').value.trim();
   if (!title) return toast('Skriv en titel först!');
+  const item = state.items.find((i) => i.id === $('#addTaskItem').value) || {};
+  const tag = $('#addTaskTag').value.trim();
   state.tasks.push({
     id: 't' + Date.now(),
-    itemId: $('#addTaskItem').value,
-    category: (state.items.find((i) => i.id === $('#addTaskItem').value) || {}).room || 'Övrigt',
+    itemId: item.id || $('#addTaskItem').value,
+    category: item.room === 'Latex' ? 'Plagg' : (item.room || 'Övrigt'),
+    tag,
     title,
     intervalDays: Number($('#addTaskInt').value),
     lastDone: null,
     notes: $('#addTaskNote').value.trim()
   });
   $('#addTaskTitle').value = '';
+  $('#addTaskTag').value = '';
   $('#addTaskNote').value = '';
   save(); renderAll(); toast('Uppgift tillagd!');
 });
